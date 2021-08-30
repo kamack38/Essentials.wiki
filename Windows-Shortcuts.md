@@ -21,11 +21,11 @@ All apps you can run using `Windows Run` or simply by typing in the `Windows Sea
  <summary>Windows Run & Windows Search</summary>
  Windows Run :
  <br />
- <img src="https://github.com/kamack38/Essenstials/img/WinRunMenu.png">
+ <img src="https://github.com/kamack38/Essenstials/blob/master/img/WinRunMenu.png">
  <br />
  Windows Search :
  <br />
- <img src="img/WinSearchMenu.png">
+ <img src="https://github.com/kamack38/Essenstials/blob/master/img/WinSearchMenu.png">
 </details>
 
 Name | Function
