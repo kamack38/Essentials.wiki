@@ -19,11 +19,14 @@ All apps you can run using `Windows Run` or simply by typing in the `Windows Sea
 
 <details>
  <summary>Windows Run & Windows Search</summary>
+
  Windows Run : 
+
  ![Windows Run](https://github.com/kamack38/Essenstials/blob/master/img/WinRunMenu.png)
- Windows Search :
- <br />
- <img src="https://github.com/kamack38/Essenstials/blob/master/img/WinSearchMenu.png">
+
+ Windows Search : 
+
+ ![Windows Run](https://github.com/kamack38/Essenstials/blob/master/img/WinSearchMenu.png)
 </details>
 
 Name | Function
