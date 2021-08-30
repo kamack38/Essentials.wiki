@@ -1,4 +1,4 @@
-# Setup SSH Server
+# On Windows
 
 ## Install OpenSSH Server and Client
 
@@ -62,18 +62,81 @@ scp C:\Users\username\.ssh\id_rsa.pub user1@domain1:C:\Users\username\.ssh\autho
 
 #### Administrative user
 
-The contents of your public key `~\.ssh\id_rsa.pub)` needs to be placed on the server into a text file called administrators_authorized_keys in `C:\ProgramData\ssh\`. The OpenSSH client includes scp, which is a secure file-transfer utility, to help with this. The ACL on this file needs to be configured to only allow access to administrators and System.
+The contents of your public key `~\.ssh\id_rsa.pub)` needs to be placed on the server into a text file called administrators_authorized_keys in `C:\ProgramData\ssh\`. The ACL on this file needs to be configured to only allow access to administrators and System.
 
-Add line to C:\ProgramData\ssh\sshd_config :
+Add line to `C:\ProgramData\ssh\sshd_config` :
 
 ```
 Match Group administratorzy
   AuthorizedKeysFile __PROGRAMDATA__/ssh/administrators_authorized_keys
 ```
 
-Place your Public Key into C:\ProgramData\ssh\administrators_authorized_keys. Then setup permissions.
+Place your Public Key into `C:\ProgramData\ssh\administrators_authorized_keys`. Then setup permissions.
 
 ```powershell
 icacls.exe "C:\ProgramData\ssh\administrators_authorized_keys" /inheritance:r /grant "Administratorzy:F" /grant "SYSTEM:F"
 Restart-Service *sshd*
+```
+
+# On WSL
+
+## Install SSH Server
+
+```bash
+sudo apt remove openssh-server
+sudo apt install openssh-server
+```
+
+## Enable password login (optional)
+
+1. Edit the sshd_config file by running the command `sudo vim /etc/ssh/sshd_config`
+2. In the sshd_config file:
+    - Change `PasswordAuthentication` to yes
+    - Add your login user to the bottom of the file by using this command: `AllowUsers yourusername`. Don’t forget to replace `yourusername` with your actually username.
+    - Do `:wq` to **Save and Exit**
+
+## Start or restart the SSH service
+
+- Check the status of the ssh service:
+```
+service ssh status
+```
+
+- Start ssh server
+```
+sudo service ssh start 
+```
+
+- Restart ssh server
+```
+sudo service ssh --full-restart 
+```
+
+## Allow SSH service to start without password
+
+1. Edit visudo
+```
+sudo visudo
+```
+2. Add the following line
+```
+%sudo ALL=NOPASSWD: /usr/sbin/sshd
+```
+after `%sudo  ALL=(ALL:ALL) ALL`
+
+You can test that you don’t need a sudo password when you start ssh by running sudo service ssh --full-restart (if ssh is already running) or sudo service ssh start(if ssh is not running)
+
+## Add port forward rule
+
+Now you need to set up port forwarding to be able to connect to your WSL server and not interfere in any SSH Servers on your Windows machine.
+
+> **Note:** You **DO NOT** need to do this if you don't have any SSH servers on your Windows machine
+
+- `listenport=` - could be any opened and unused port
+- `connectport` - is your ssh server port on WSL (by default 22)
+- `connectaddress=` - is your WSL address (`ip addr | grep 'eth0' | grep 'inet ' | awk '{print $2}'`). From `WSL Build 18945` you can simply use `localhost`.
+
+- Example : 
+```
+netsh interface portproxy add v4tov4 listenport=8080 listenaddress=0.0.0.0 connectport=22 connectaddress=localhost
 ```
