@@ -8,7 +8,7 @@
     - [File Explorer](#file-explorer)
   - [Browser](#browser)
   - [Google Translate](#google-translate)
-  - [Github](#github)
+  - [GitHub](#github)
     - [Repositories](#repositories)
 
 ## Windows
@@ -38,7 +38,7 @@ Name | Function
 `control` | Control Panel
 `msconfig` | System Configuration Utility
 `devmgmt.msc` | Device Manager
-`winver` | Shows your windows version
+`winver` | Shows your Windows version
 `wt` | Runs [Windows Terminal](https://www.microsoft.com/pl-pl/p/windows-terminal/9n0dx20hk701?activetab=pivot:overviewtab)
 
 ### Commands
@@ -48,8 +48,8 @@ Command | Function
 `cls` | clears console
 `dir`, `ls` | shows files and directories in current path
 `scp [source] [target]` *scp -r user@host:/path \path\folder* | copies file from remote server
-`NETSH WLAN SHOW PROFILE` | shows saved wifi profiles
-`NETSH WLAN SHOW PROFILE [profile name] KEY=CLEAR` | shows wifi password
+`NETSH WLAN SHOW PROFILE` | shows saved Wi-Fi profiles
+`NETSH WLAN SHOW PROFILE [profile name] KEY=CLEAR` | shows Wi-Fi password
 `netsh interface set interface "Wi-fi" enable/disable` | enables/disable Wi-Fi
 
 ### Shortcuts
@@ -77,7 +77,7 @@ Key | Function
 <kbd>Win</kbd> + <kbd>M</kbd> | Minimize all Windows
 <kbd>Win</kbd> + <kbd>P</kbd> | Show Display Options
 <kbd>Win</kbd> + <kbd>P</kbd> |  Open the Run dialog box
-<kbd>Win</kbd> + <kbd>S</kbd> | Open Windows Serach
+<kbd>Win</kbd> + <kbd>S</kbd> | Open Windows Search
 <kbd>Win</kbd> + <kbd>T</kbd> | Cycle through apps on the taskbar
 <kbd>Win</kbd> + <kbd>V</kbd> | Show Clipboard History
 <kbd>Win</kbd> + <kbd>TAB</kbd> | Show Task View
@@ -101,7 +101,7 @@ Name | Function
 <kbd>Alt</kbd> + <kbd>🡡</kbd> | View the folder that the folder was in
 <kbd>Alt</kbd> + <kbd>🡢</kbd> | View the next folder
 <kbd>Alt</kbd> + <kbd>🡠</kbd>| View the previous folder
-<kbd>Alt</kbd> + <kbd>Enter</kbd> | Open the Properties dialog box for the selected item
+<kbd>Alt</kbd> + <kbd>Enter</kbd> | Open the Properties' dialog box for the selected item
 
 ## Browser
 
@@ -120,15 +120,15 @@ Key | Function
 -|-
 <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>S</kbd> | Switch Translated Language
 
-## Github 
+## GitHub 
 
 
 
 ### Repositories
 
-Keybind | Function
+Key bind | Function
 -|-
-<kbd>ctrl</kbd> + <kbd>/</kbd> | Focus secondary search bar
+<kbd>Ctrl</kbd> + <kbd>/</kbd> | Focus secondary search bar
 <kbd>g</kbd> <kbd>c</kbd> | Go to Code
 <kbd>g</kbd> <kbd>i</kbd> | Go to Issues
 <kbd>g</kbd> <kbd>p</kbd> | Go to Pull Requests
