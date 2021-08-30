@@ -7,7 +7,7 @@
 Add-WindowsCapability -Online -Name OpenSSH.Client~~~~0.0.1.0
 Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0
 ```
-### OR using chocolatey
+### OR using Chocolatey
 
 ```powershell
 choco install openssh --pre
@@ -139,4 +139,10 @@ Now you need to set up port forwarding to be able to connect to your WSL server 
 - Example : 
 ```
 netsh interface portproxy add v4tov4 listenport=8080 listenaddress=0.0.0.0 connectport=22 connectaddress=localhost
+```
+
+## Test SSH Connection
+
+```
+ssh username@your_computers_ipv4
 ```
