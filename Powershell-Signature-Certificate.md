@@ -17,7 +17,13 @@ New-SelfSignedCertificate -Subject "E=$email,CN=$name" -TextExtension @("2.5.29.
 
 ```powershell
 # $cert = "Cert:\CurrentUser\My\"
+
+# Use this if you have more than one codesigning certificate:
 $cert = (Get-ChildItem Cert:\CurrentUser\My -codesigning | Where-Object {$_.FriendlyName -like "$friendlyName"})
+
+# Otherwise you can use this:
+$cert = (Get-ChildItem cert:\CurrentUser\My -codesigning)[0]
+
 Set-AuthenticodeSignature -Certificate:$cert -FilePath:"$fileToSign"
 ```
 
