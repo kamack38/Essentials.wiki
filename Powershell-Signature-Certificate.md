@@ -16,8 +16,8 @@ New-SelfSignedCertificate -Subject "E=$email,CN=$name" -TextExtension @("2.5.29.
 # Signing File
 
 ```powershell
-$cert = "Cert:\CurrentUser\My\"
-$cert += (Get-ChildItem Cert:\CurrentUser\My | Where-Object {$_.FriendlyName -like "$friendlyName"} | Select-Object Thumbprint).Thumbprint
+# $cert = "Cert:\CurrentUser\My\"
+$cert = (Get-ChildItem Cert:\CurrentUser\My -codesigning | Where-Object {$_.FriendlyName -like "$friendlyName"})
 Set-AuthenticodeSignature -Certificate:$cert -FilePath:"$fileToSign"
 ```
 
