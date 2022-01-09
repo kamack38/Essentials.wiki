@@ -1,14 +1,14 @@
-## Cheatsheets
+# Cheatsheets
 
 https://devdocs.io/
 https://devhints.io/
 https://overapi.com/
 
-### HTML
+## HTML
 
 https://codeguide.co/#html
 
-### CSS
+## CSS
 
 https://adam-marsden.co.uk/css-cheat-sheet
 https://css-tricks.com/almanac/
@@ -18,27 +18,64 @@ https://grid.malven.co/
 
 https://codeguide.co/#css
 
-### JavaScript
+## JavaScript
 
 https://www.codecademy.com/learn/introduction-to-javascript/modules/learn-javascript-introduction/cheatsheet
 
 https://github.com/ryanmcdermott/clean-code-javascript
 
-### JS Frameworks
+## JS Frameworks
+
+### React
 
 https://reactcheatsheet.com/
 
+## React Libraries
+
+### MUi
+
+https://mui.com/
+
+![Preview](assets/MUI.png)
+
+### Chakra-Ui
+
+https://chakra-ui.com/
+
+![Preview](assets/chakra-ui.png)
+
+### Mantine
+
+https://mantine.dev/
+
+![Preview](assets/mantine.png)
+
 ## Generators
 
+### Waves
+
 https://getwaves.io/
+
+### Custom Shape Divider
+
 https://www.shapedivider.app/
+
+### Glassmorphism
+
 https://ui.glass/generator/
-https://app.haikei.app/
+
+### Clip-Path Maker
 
 https://bennettfeely.com/clippy/
+
+### Other
+
+https://app.haikei.app/
 
 ## Icons/Images
 
 https://unsplash.com/
 
 https://coolicons.cool/
+
+https://react-icons.github.io/react-icons/
