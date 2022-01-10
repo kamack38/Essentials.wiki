@@ -78,4 +78,22 @@ https://unsplash.com/
 
 https://coolicons.cool/
 
+![Preview](assets/coolicons.png)
+
+https://www.flaticon.com/
+
+![Preview](assets/flaticon.png)
+
+https://thenounproject.com/
+
+![Preview](assets/thenounproject.png)
+
+https://iconscout.com/unicons
+
+![Preview](assets/unicons.png)
+
+https://feathericons.com/
+
+![Preview](assets/feathericons.png)
+
 https://react-icons.github.io/react-icons/
