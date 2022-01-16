@@ -1,8 +1,8 @@
 # Commit emojis
 
-## Currently using [gitmoji](https://gitmoji.dev/)
+# Currently using [gitmoji](https://gitmoji.dev/)
 
-## [Deprecated] Legend
+#### [Deprecated] Legend
 
 | Emoji | GFM shortcode        | When to use it?                       |
 | ----- | -------------------- | ------------------------------------- |
