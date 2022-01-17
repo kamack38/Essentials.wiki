@@ -1,3 +1,47 @@
+# Setup WSL 2
+
+## Enable WSL 2 and update the linux kernel ([Source](https://docs.microsoft.com/en-us/windows/wsl/install-win10))
+
+```powershell
+# In PowerShell as Administrator
+
+# Enable WSL and VirtualMachinePlatform features
+dism.exe /online /enable-feature /featurename:Microsoft-Windows-Subsystem-Linux /all /norestart
+dism.exe /online /enable-feature /featurename:VirtualMachinePlatform /all /norestart
+
+# Download and install the Linux kernel update package
+$wslUpdateInstallerUrl = "https://wslstorestorage.blob.core.windows.net/wslblob/wsl_update_x64.msi"
+$downloadFolderPath = (New-Object -ComObject Shell.Application).NameSpace('shell:Downloads').Self.Path
+$wslUpdateInstallerFilePath = "$downloadFolderPath/wsl_update_x64.msi"
+$wc = New-Object System.Net.WebClient
+$wc.DownloadFile($wslUpdateInstallerUrl, $wslUpdateInstallerFilePath)
+Start-Process -Filepath "$wslUpdateInstallerFilePath"
+
+# Set WSL default version to 2
+wsl --set-default-version 2
+```
+
+- [Install Ubuntu from Microsoft Store](https://www.microsoft.com/pl-pl/p/ubuntu/9nblggh4msv6)
+- [Install Arch from github](https://github.com/yuk7/ArchWSL)
+
+## Install common dependencies
+
+```shell script
+#!/bin/bash
+
+sudo apt update && sudo apt install -y \
+    apt-transport-https \
+    ca-certificates \
+    curl \
+    gnupg-agent \
+    software-properties-common \
+    git \
+    make \
+    tig \
+    tree \
+    zip unzip
+```
+
 # TPC Network Forwarding
 
 ## Introduction
@@ -25,12 +69,13 @@ The script must be run at login ,under highest privileges to work, and Powershel
 
 Enable PowerShell to run external scripts, run the command below in PowerShell with administrative privileges.
 
-### How To:
+### How To
+
 Go to search, search for task scheduler. In the actions menu on the right, click on create task.
 Enter Name, go to triggers tab. Create a new trigger, with a begin task as you login, set delay to 10s.
 Go to the actions and add the script. If you are using Laptop, go to settings and enable run on power.
 
-```
+```powershell
 
 $remoteport = bash.exe -c "ifconfig eth0 | grep 'inet '"
 $found = $remoteport -match '\d{1,3}\.\d{1,3}\.\d{1,3}\.\d{1,3}';
@@ -67,15 +112,16 @@ for( $i = 0; $i -lt $ports.length; $i++ ){
   iex "netsh interface portproxy add v4tov4 listenport=$port listenaddress=$addr connectport=$port connectaddress=$remoteport";
 }
 ```
+
 ### Credits
 
 **[edwindijas](https://github.com/microsoft/WSL/issues/4150#issuecomment-504209723)**
 
 # Ubuntu GUI
 
-## Install *xrdp*, *xface4* and *ifconfig*
+## Install _xrdp_, _xface4_ and _ifconfig_
 
-```
+```bash
 sudo apt update && sudo apt -y upgrade
 sudo apt-get purge xrdp
 sudo apt install -y xrdp
@@ -84,9 +130,9 @@ sudo apt install -y xfce4-goodies
 sudo apt install -y ifconfig
 ```
 
-## *Configuration*
+## _Configuration_
 
-```
+```bash
 sudo cp /etc/xrdp/xrdp.ini /etc/xrdp/xrdp.ini.bak
 sudo sed -i 's/3389/3390/g' /etc/xrdp/xrdp.ini
 sudo sed -i 's/max_bpp=32/#max_bpp=32\nmax_bpp=128/g' /etc/xrdp/xrdp.ini
@@ -94,22 +140,22 @@ sudo sed -i 's/xserverbpp=24/#xserverbpp=24\nxserverbpp=128/g' /etc/xrdp/xrdp.in
 echo xfce4-session > ~/.xsession
 ```
 
-1. Edit *`/etc/xrdp/startwm.sh`*
+1. Edit _`/etc/xrdp/startwm.sh`_
 
-```
+```bash
 sudo nano /etc/xrdp/startwm.sh
 ```
 
-2. Comment these lines : 
+2. Comment these lines :
 
-```
+```bash
 #test -x /etc/X11/Xsession && exec /etc/X11/Xsession
 #exec /bin/sh /etc/X11/Xsession
 ```
 
 3. Add these lines:
 
-```
+```bash
 # xfce
 startxfce4
 
@@ -117,11 +163,13 @@ sudo /etc/init.d/xrdp start
 ```
 
 4. Now in Windows, use Remote Desktop Connection
-```
+
+```bash
 mstsc.exe /v:localhost:3390
 ```
 
 ## Connection form outside
+
 In PowerShell as administrator
 
 ```
