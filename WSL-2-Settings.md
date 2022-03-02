@@ -23,6 +23,7 @@ wsl --set-default-version 2
 
 - [Install Ubuntu from Microsoft Store](https://www.microsoft.com/pl-pl/p/ubuntu/9nblggh4msv6)
 - [Install Arch from github](https://github.com/yuk7/ArchWSL)
+- [Install Manjaro from github](https://github.com/sileshn/ManjaroWSL)
 
 ## Install common dependencies
 
