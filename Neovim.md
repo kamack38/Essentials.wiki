@@ -85,6 +85,8 @@
 - `i` - inner
 - `a` - "a" (around)
 
+[All text objects](https://neovim.io/doc/user/vimindex.html#_2.1-text-objects)
+
 ## Jumping
 
 - `(` and `)` moves between senteces
@@ -105,6 +107,9 @@
 - `<C-W>[count]|` set window width
 - `<C-W>[count]>` increase window width
 - `<C-W>[count]<` decrease window width
+
+[See more](https://neovim.io/doc/user/windows.html#_3.-opening-and-closing-a-window)
+[All window commands](https://neovim.io/doc/user/vimindex.html#_2.2-window-commands)
 
 ## Sessions
 
