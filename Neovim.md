@@ -123,4 +123,3 @@
 - `.\{-}` not greedy version of `.*`
 - `&` inserts the matched text in a replacement pattern
 
-

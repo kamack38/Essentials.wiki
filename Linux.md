@@ -1,4 +1,16 @@
-# Linux
+# Linux Cheatsheet
+
+- `shred <file>` overwrite some file with random content and delete it
+- `basename/dirname <path>` get the basename/dirname of the path
+
+## Pacman
+
+- `pacman -F <name>` find which package provides a specified binary
+
+## Tricks
+
+- `ctrl+z` suspend current job (make a program run in a background)
+- `fg` bring most recently suspended or running background job to foreground
 
 ## Pipewire
 
