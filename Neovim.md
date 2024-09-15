@@ -10,6 +10,7 @@
 - `<C-u>` (insert mode) undo treated like an operation (u) reverses it
 - `<C-a>` increment number
 - `<C-x>` decrement number
+- `<C-g>` print full file path
 - `:verbose set <value>?` get which file changes a variable
 
 ## Marks
@@ -94,6 +95,17 @@
 - `<C-o>` move backwards through the jump list
 - `<C-i>` move forward through the jump list
 
+## Splits
+
+- `<C-hjkl>` move between splits
+- `<C-W> =` make all splits equally high and wide
+- `<C-W>[count]_` set window height
+- `<C-W>[count]+` increase window height
+- `<C-W>[count]-` decrease window height
+- `<C-W>[count]|` set window width
+- `<C-W>[count]>` increase window width
+- `<C-W>[count]<` decrease window width
+
 ## Sessions
 
 - `:mksession <path>` creates a session file
@@ -110,4 +122,5 @@
 - `:g!/pattern/d` remove lines that do NOT match
 - `.\{-}` not greedy version of `.*`
 - `&` inserts the matched text in a replacement pattern
+
 
