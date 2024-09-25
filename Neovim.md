@@ -7,13 +7,15 @@
 - `:%!` filter the entire buffer through an external command
 - `gp` selects the pasted text (custom)
 - `ga` information about a character under cursor
+- `gU{motion}` convert to uppercase
+- `gu{motion}` convert to lowercase
 - `<C-u>` (insert mode) undo treated like an operation (u) reverses it
 - `<C-a>` increment number
 - `<C-x>` decrement number
 - `<C-g>` print full file path
 - `:verbose set <value>?` get which file changes a variable
 
-## Marks
+## Marks (via yehuohan/marks.nvim)
 
 - `mx` toggle mark 'x' and display it in the leftmost column
 - `dmx` remove mark 'x' where x is a-zA-Z
