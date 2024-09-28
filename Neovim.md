@@ -170,3 +170,7 @@
 - `:g!/pattern/d` remove lines that do NOT match
 - `.\{-}` not greedy version of `.*`
 - `&` inserts the matched text in a replacement pattern
+
+## Tips
+
+- `v<text-object><Esc>` to go to the text object
