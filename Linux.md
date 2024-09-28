@@ -1,6 +1,11 @@
 # Linux Cheatsheet
 
 - `shred <file>` overwrite some file with random content and delete it
+
+> [!WARNING]
+> This does not work on COW filesystems file BTRFS, ZFS and BCacheFS. COW can be
+> disabled for a single file using `chattr +C /dir/file`
+
 - `basename/dirname <path>` get the basename/dirname of the path
 
 ## Pacman
