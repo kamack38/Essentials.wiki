@@ -174,3 +174,5 @@
 ## Tips
 
 - `v<text-object><Esc>` to go to the text object
+
+[All NeoVim mappings](https://neovim.io/doc/user/vimindex.html#_2.2-window-commands)
