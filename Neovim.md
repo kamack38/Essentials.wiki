@@ -14,7 +14,6 @@
 - `<C-a>` increment number
 - `<C-x>` decrement number
 - `<C-g>` print full file path
-- `:verbose set <value>?` get which file changes a variable
 - `o` jump between the start and the end of a visual selection
 
 ## Marks (via yehuohan/marks.nvim)
@@ -174,5 +173,6 @@
 ## Tips
 
 - `v<text-object><Esc>` to go to the text object
+- `:verbose set <value>?` get which file changes a variable
 
 [All NeoVim mappings](https://neovim.io/doc/user/vimindex.html#_2.2-window-commands)
