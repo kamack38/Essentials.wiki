@@ -2,7 +2,8 @@
 
 - `:w ++p` to save a file and create all necessary directories
 - `:f ./newfile` copy currently opened file and give it a new name
-- `:e %:h/file` edit a file relative to the currently opened buffer parent directory 
+- `:e %:h/file` edit a file relative to the currently opened buffer parent
+  directory
 - `:reg` show contents of the registers
 - `:%!` filter the entire buffer through an external command
 - `gp` selects the pasted text (custom)
@@ -14,6 +15,7 @@
 - `<C-x>` decrement number
 - `<C-g>` print full file path
 - `:verbose set <value>?` get which file changes a variable
+- `o` jump between the start and the end of a visual selection
 
 ## Marks (via yehuohan/marks.nvim)
 
@@ -21,15 +23,16 @@
 - `dmx` remove mark 'x' where x is a-zA-Z
 - `'x` go to mark 'x'
 - `m,` place the next available mark
-- `m.` if no mark on line, place the next available mark. Otherwise, remove (first) existing mark.
+- `m.` if no mark on line, place the next available mark. Otherwise, remove
+  (first) existing mark.
 - `m-` delete all marks from the current line
 - `m<Space>` delete all marks from the current buffer
-- ``]` `` jump to next mark
-- ``[` `` jump to prev mark
+- `` ]` `` jump to next mark
+- `` [` `` jump to prev mark
 - `]'` jump to start of next line containing a mark
 - `['` jump to start of prev line containing a mark
-- `` `]`` jump by alphabetical order to next mark
-- `` `[`` jump by alphabetical order to prev mark
+- `` `] `` jump by alphabetical order to next mark
+- `` `[ `` jump by alphabetical order to prev mark
 - `']` jump by alphabetical order to start of next line having a mark
 - `'[` jump by alphabetical order to start of prev line having a mark
 - `m/` open location list and display marks from current buffer
@@ -44,19 +47,19 @@
 
 ## Surrond (via nvim-surround)
 
-- `ys{motion}{char}` surronds a *{motion}* with a _{char}_
+- `ys{motion}{char}` surronds a _{motion}_ with a _{char}_
 
 ### Examples
 
-    Old text                    Command         New text
---------------------------------------------------------------------------------
-    surr*ound_words             ysiw)           (surround_words)
-    *make strings               ys$"            "make strings"
-    [delete ar*ound me!]        ds]             delete around me!
-    remove <b>HTML t*ags</b>    dst             remove HTML tags
-    'change quot*es'            cs'"            "change quotes"
-    <b>or tag* types</b>        csth1<CR>       <h1>or tag types</h1>
-    delete(functi*on calls)     dsf             function calls
+| Old text                 | Command   | New text              |
+| ------------------------ | --------- | --------------------- |
+| surr*ound_words          | ysiw)     | (surround_words)      |
+| *make strings            | ys$"      | "make strings"        |
+| [delete ar*ound me!]     | ds]       | delete around me!     |
+| remove <b>HTML t*ags</b> | dst       | remove HTML tags      |
+| 'change quot*es'         | cs'"      | "change quotes"       |
+| <b>or tag* types</b>     | csth1<CR> | <h1>or tag types</h1> |
+| delete(functi*on calls)  | dsf       | function calls        |
 
 ## Motions
 
@@ -78,9 +81,9 @@
 - `s` - a sentence
 - `p` - a paragraph
 - `t` - a \<tag>
-- `[]/<>` - a []/<>  block
-- `()/b` - a ()  block
-- `{}/B` - a {}  block
+- `[]/<>` - a []/<> block
+- `()/b` - a () block
+- `{}/B` - a {} block
 
 ### Modifiers
 
@@ -92,15 +95,15 @@
 ### Additional text objects (via nvim-various-textobjs)
 
 | textobject             | description                                                                                | inner / outer                                                                             | forward-seeking |     default keymaps      | filetypes (for default keymaps) |
-|:-----------------------|:-------------------------------------------------------------------------------------------|:------------------------------------------------------------------------------------------|:----------------|:------------------------:|:--------------------------------|
+| :--------------------- | :----------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------- | :-------------- | :----------------------: | :------------------------------ |
 | indentation            | surrounding lines with same or higher indentation                                          | [see overview from vim-indent-object](https://github.com/michaeljsmith/vim-indent-object) | \-              | `ii`, `ai`, `aI`, (`iI`) | all                             |
 | restOfIndentation      | lines down with same or higher indentation                                                 | \-                                                                                        | \-              |           `R`            | all                             |
 | greedyOuterIndentation | outer indentation, expanded to blank lines; useful to get functions with annotations       | outer includes a blank, like `ap`/`ip`                                                    | \-              |        `ag`/`ig`         | all                             |
-| subword                | like `iw`, but treating `-` and `_` as word delimiters *and* only part of camelCase        | outer includes trailing `_`,`-`, or space                                                 | \-              |        `iS`/`aS`         | all                             |
+| subword                | like `iw`, but treating `-` and `_` as word delimiters _and_ only part of camelCase        | outer includes trailing `_`,`-`, or space                                                 | \-              |        `iS`/`aS`         | all                             |
 | toNextClosingBracket   | from cursor to next closing `]`, `)`, or `}`                                               | \-                                                                                        | small           |           `C`            | all                             |
 | toNextQuotationMark    | from cursor to next unescaped[^1] `"`, `'`, or `` ` ``                                     | \-                                                                                        | small           |           `Q`            | all                             |
-| anyQuote               | between any unescaped[^1] `"`, `'`, or `` ` `` *in a line*                                 | outer includes the quotation marks                                                        | small           |           `iq`/`aq`      | all                             |
-| anyBracket             | between any `()`, `[]`, or `{}` *in a line*                                                | outer includes the brackets                                                               | small           |           `io`/`ao`      | all                             |
+| anyQuote               | between any unescaped[^1] `"`, `'`, or `` ` `` _in a line_                                 | outer includes the quotation marks                                                        | small           |        `iq`/`aq`         | all                             |
+| anyBracket             | between any `()`, `[]`, or `{}` _in a line_                                                | outer includes the brackets                                                               | small           |        `io`/`ao`         | all                             |
 | restOfParagraph        | like `}`, but linewise                                                                     | \-                                                                                        | \-              |           `r`            | all                             |
 | entireBuffer           | entire buffer as one text object                                                           | \-                                                                                        | \-              |           `gG`           | all                             |
 | nearEoL                | from cursor position to end of line, minus one character                                   | \-                                                                                        | \-              |           `n`            | all                             |
@@ -167,4 +170,3 @@
 - `:g!/pattern/d` remove lines that do NOT match
 - `.\{-}` not greedy version of `.*`
 - `&` inserts the matched text in a replacement pattern
-
