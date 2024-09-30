@@ -7,6 +7,7 @@
 - `:reg` show contents of the registers
 - `:%!` filter the entire buffer through an external command
 - `gp` selects the pasted text (custom)
+- `gv` reselects the last selection
 - `ga` information about a character under cursor
 - `gU{motion}` convert to uppercase
 - `gu{motion}` convert to lowercase
