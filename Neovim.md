@@ -171,6 +171,11 @@
 - `.\{-}` not greedy version of `.*`
 - `&` inserts the matched text in a replacement pattern
 
+## Command-line
+
+- `<C-b>` cursor to begin of command-line
+- `<C-e>` cursor to end of command-line
+
 ## Tips
 
 - `v<text-object><Esc>` to go to the text object
