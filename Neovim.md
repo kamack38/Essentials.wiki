@@ -20,30 +20,22 @@
 ## Marks (via yehuohan/marks.nvim)
 
 - `mx` toggle mark 'x' and display it in the leftmost column
-- `dmx` remove mark 'x' where x is a-zA-Z
+- `m,` set the next available alphabetical (lowercase) mark
+- `m;` toggle the next available mark at the current line
+- `dmx` remove mark 'x'
+- `dm-` delete all marks on the current line
+- `dm<Space>` delete all marks in the current buffer
+
 - `'x` go to mark 'x'
-- `m,` place the next available mark
-- `m.` if no mark on line, place the next available mark. Otherwise, remove
-  (first) existing mark.
-- `m-` delete all marks from the current line
-- `m<Space>` delete all marks from the current buffer
-- `` ]` `` jump to next mark
-- `` [` `` jump to prev mark
-- `]'` jump to start of next line containing a mark
-- `['` jump to start of prev line containing a mark
-- `` `] `` jump by alphabetical order to next mark
-- `` `[ `` jump by alphabetical order to prev mark
-- `']` jump by alphabetical order to start of next line having a mark
-- `'[` jump by alphabetical order to start of prev line having a mark
-- `m/` open location list and display marks from current buffer
-- `m[0-9]` toggle the corresponding marker !@#$%^&*()
-- `m<S-[0-9]>` remove all markers of the same type
-- `]-` jump to next line having a marker of the same type
-- `[-` jump to prev line having a marker of the same type
-- `]=` jump to next line having a marker of any type
-- `[=` jump to prev line having a marker of any type
-- `m?` open location list and display markers from current buffer
-- `m<BS>` remove all markers
+- `` ]` ``/`m]` jump to next mark
+- `` [` ``/`m[`jump to prev mark
+
+- `m[0-9]` set bookmark from group 0-9
+- `dm[0-9]` remove all bookmarks from group 0-9
+- `m}`move to the next bookmark having the same type as the bookmark under the
+  cursor.
+- `m{` move to the previous bookmark having the same type as the bookmark under
+  the cursor.
 
 ## Surrond (via nvim-surround)
 
