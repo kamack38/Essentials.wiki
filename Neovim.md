@@ -16,6 +16,7 @@
 - `<C-x>` decrement number
 - `<C-g>` print full file path
 - `o` jump between the start and the end of a visual selection
+- `q{uppercase letter}` append to a macro
 
 ## Marks (via yehuohan/marks.nvim)
 
