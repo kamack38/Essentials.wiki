@@ -125,7 +125,7 @@
 
 ## Jumping
 
-- `(` and `)` moves between senteces
+- `(` and `)` moves between sentences
 - `{` and `}` moves between paragraphs
 - `[` and `]` jumps between objects
 - `%` jumps between matching braces
@@ -136,6 +136,7 @@
 ## Splits
 
 - `<C-hjkl>` move between splits
+- `<C-W> HJKL` move split
 - `<C-W> =` make all splits equally high and wide
 - `<C-W>[count]_` set window height
 - `<C-W>[count]+` increase window height
@@ -144,8 +145,19 @@
 - `<C-W>[count]>` increase window width
 - `<C-W>[count]<` decrease window width
 
+- `:vert[ical] {cmd}` Execute {cmd}. If it contains a command that splits a
+  window, it will be split vertically. (Useful for vertical help)
+
 [See more](https://neovim.io/doc/user/windows.html#_3.-opening-and-closing-a-window)
 [All window commands](https://neovim.io/doc/user/vimindex.html#_2.2-window-commands)
+
+## Tabs
+
+- `:tabnew` create a new tab page with an empty window
+- `gt` go to the next tab page.
+- `gT` go to the previous tab page.
+
+[See more](https://neovim.io/doc/user/tabpage.html#tab-page)
 
 ## Sessions
 
