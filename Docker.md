@@ -4,12 +4,13 @@
 
 Remove any stopped containers, volumes and all unused images
 
-```docker
+```bash
 docker system prune -a
 ```
 
-Remove all unused local volumes. Unused local volumes are those which are not referenced by any containers
+Remove all unused local volumes. Unused local volumes are those which are not
+referenced by any containers
 
-```powershell
+```bash
 docker volume prune -f
 ```

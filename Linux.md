@@ -7,10 +7,36 @@
 > disabled for a single file using `chattr +C /dir/file`
 
 - `basename/dirname <path>` get the basename/dirname of the path
+- `journalctl -p 3 -xb` show system errors and add e\[x\]planations for current
+  \[b\]oot
+- `sudoedit` edit files as a super user using specified `$EDITOR`
+- `sudo udevadm control --reload-rules && sudo udevadm trigger` reload udev
+  rules
+- `gpg-connect-agent reloadagent /bye` reload gpg-agent
+- `sudo systemctl daemon-reload` reload systemd services
+- `systemctl --user restart wireplumber pipewire pipewire-pulse` restart sound
+  services
 
-## Pacman
+## Archlinux
 
 - `pacman -F <name>` find which package provides a specified binary
+- `pacman -Rns (pacman -Qtdq)` clean orphans
+- `pacman -Sc` clean cache
+- `makepkg --printsrcinfo > .SRCINFO` generate .SRCINFO for a package
+
+## ffmpeg
+
+### Extract audio from file
+
+```bash
+ffmpeg -i input_file -vn -f mp3 output_file
+```
+
+### Add soft subtitles to the selected video file
+
+```bash
+ffmpeg -i video_file -i subtitles_file -c copy -c:s mov_text -metadata:s:s:1 language=eng output_file
+```
 
 ## Tricks
 
@@ -18,6 +44,8 @@
 - `fg` bring most recently suspended or running background job to foreground
 
 ## Pipewire
+
+- `cat /proc/asound/cards` list sound cards
 
 ### Output to multiple sinks at once
 
