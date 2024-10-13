@@ -181,9 +181,14 @@
 - `<C-b>` cursor to begin of command-line
 - `<C-e>` cursor to end of command-line
 
+## Ranges
+
+- `:*` uses last visual area after visual mode has already ended
+
 ## Tips
 
 - `v<text-object><Esc>` to go to the text object
 - `:verbose set <value>?` get which file changes a variable
+- `:'<,'>t'a` to copy selection last selection under mark `a`
 
 [All NeoVim mappings](https://neovim.io/doc/user/vimindex.html)
