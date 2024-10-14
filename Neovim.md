@@ -37,7 +37,9 @@
 
 ## Surrond (via nvim-surround)
 
-- `ys{motion}{char}` surronds a _{motion}_ with a _{char}_
+- `ys{motion}{char}` - surrounds a _{motion}_ with a _{char}_
+- `ds{char}` - delete a _{char}_ surround
+- `cs{char1}{char2}` - changes a _{char1}_ surround to _{char2}_
 
 ### Examples
 
