@@ -1,42 +1,39 @@
 # Neovim Cheatsheet
 
-- `:w ++p` to save a file and create all necessary directories
-- `:f ./newfile` copy currently opened file and give it a new name
-- `:e %:h/file` edit a file relative to the currently opened buffer parent
+- `:w ++p` - to save a file and create all necessary directories
+- `:f ./newfile` - copy currently opened file and give it a new name
+- `:e %:h/file` - edit a file relative to the currently opened buffer parent
   directory
-- `:reg` show contents of the registers
-- `:%!` filter the entire buffer through an external command
-- `gp` selects the pasted text (custom)
-- `gv` reselects the last selection
-- `ga` information about a character under cursor
-- `gU{motion}` convert to uppercase
-- `gu{motion}` convert to lowercase
-- `<C-u>` (insert mode) undo treated like an operation (u) reverses it
-- `<C-a>` increment number
-- `<C-x>` decrement number
-- `<C-g>` print full file path
-- `o` jump between the start and the end of a visual selection
-- `q{uppercase letter}` append to a macro
+- `:reg` - show contents of the registers
+- `:%!` - filter the entire buffer through an external command
+- `gp` - selects the pasted text (custom)
+- `gv` - reselects the last selection
+- `ga` - information about a character under cursor
+- `gU{motion}` - convert to uppercase
+- `gu{motion}` - convert to lowercase
+- `<C-u>` - (insert mode) undo treated like an operation (u) reverses it
+- `<C-a>` - increment number
+- `<C-x>` - decrement number
+- `<C-g>` - print full file path
+- `o` - jump between the start and the end of a visual selection
+- `q{A-Z}` - append to a macro
 
 ## Marks (via yehuohan/marks.nvim)
 
-- `mx` toggle mark 'x' and display it in the leftmost column
-- `m,` set the next available alphabetical (lowercase) mark
-- `m;` toggle the next available mark at the current line
-- `dmx` remove mark 'x'
-- `dm-` delete all marks on the current line
-- `dm<Space>` delete all marks in the current buffer
-
-- `'x` go to mark 'x'
-- `` ]` ``/`m]` jump to next mark
-- `` [` ``/`m[`jump to prev mark
-
-- `m[0-9]` set bookmark from group 0-9
-- `dm[0-9]` remove all bookmarks from group 0-9
-- `m}`move to the next bookmark having the same type as the bookmark under the
-  cursor.
-- `m{` move to the previous bookmark having the same type as the bookmark under
-  the cursor.
+- `mx` - toggle mark 'x' and display it in the leftmost column
+- `m,` - set the next available alphabetical (lowercase) mark
+- `m;` - toggle the next available mark at the current line
+- `dmx` - remove mark 'x'
+- `dm-` - delete all marks on the current line
+- `dm<Space>` - delete all marks in the current buffer
+- `` ]` ``, `m]` - jump to next mark
+- `` [` ``, `m[` - jump to previous mark
+- `m[0-9]` - set bookmark from group 0-9
+- `dm[0-9]` - remove all bookmarks from group 0-9
+- `m}` - move to the next bookmark having the same type as the bookmark under
+  the cursor
+- `m{` - move to the previous bookmark having the same type as the bookmark
+  under the cursor
 
 ## Surrond (via nvim-surround)
 
@@ -56,9 +53,9 @@
 
 ## Motions
 
-- `gj` go one visual line down
-- `gk` go one visual line up
-- `gm` go to the middle of the screen
+- `gj` - go one visual line down
+- `gk` - go one visual line up
+- `gm` - go to the middle of the screen
 
 ### Line motions
 
@@ -125,27 +122,27 @@
 
 ## Jumping
 
-- `(` and `)` moves between sentences
-- `{` and `}` moves between paragraphs
-- `[` and `]` jumps between objects
-- `%` jumps between matching braces
-- `<C-]>` or `K` jump to a tag
-- `<C-o>` move backwards through the jump list
-- `<C-i>` move forward through the jump list
+- `(` and `)` - moves between sentences
+- `{` and `}` - moves between paragraphs
+- `[` and `]` - jumps between objects
+- `%` - jumps between matching braces
+- `<C-]>`, `K` - jump to a tag
+- `<C-o>` - move backwards through the jump list
+- `<C-i>` - move forward through the jump list
 
 ## Splits
 
-- `<C-hjkl>` move between splits
-- `<C-W> HJKL` move split
-- `<C-W> =` make all splits equally high and wide
-- `<C-W>[count]_` set window height
-- `<C-W>[count]+` increase window height
-- `<C-W>[count]-` decrease window height
-- `<C-W>[count]|` set window width
-- `<C-W>[count]>` increase window width
-- `<C-W>[count]<` decrease window width
+- `<C-hjkl>` - move between splits
+- `<C-W> HJKL` - move split
+- `<C-W> =` - make all splits equally high and wide
+- `<C-W>[count]_` - set window height
+- `<C-W>[count]+` - increase window height
+- `<C-W>[count]-` - decrease window height
+- `<C-W>[count]|` - set window width
+- `<C-W>[count]>` - increase window width
+- `<C-W>[count]<` - decrease window width
 
-- `:vert[ical] {cmd}` Execute {cmd}. If it contains a command that splits a
+- `:vert[ical] {cmd}` - Execute {cmd}. If it contains a command that splits a
   window, it will be split vertically. (Useful for vertical help)
 
 [See more](https://neovim.io/doc/user/windows.html#_3.-opening-and-closing-a-window)
@@ -153,42 +150,42 @@
 
 ## Tabs
 
-- `:tabnew` create a new tab page with an empty window
-- `gt` go to the next tab page.
-- `gT` go to the previous tab page.
+- `:tabnew` - create a new tab page with an empty window
+- `gt` - go to the next tab page.
+- `gT` - go to the previous tab page.
 
 [See more](https://neovim.io/doc/user/tabpage.html#tab-page)
 
 ## Sessions
 
-- `:mksession <path>` creates a session file
-- `:source <path>` reads a session file
-- `-S <path>` lods a session (cmdline option)
-- `:wshada! <path>` writes to shada file
-- `:rshada! <path>` reads from shada file
-- `:mkview <name>` creates a view
-- `:mkview <name>` loads a view
+- `:mksession <path>` - creates a session file
+- `:source <path>` - reads a session file
+- `-S <path>` - lods a session (cmdline option)
+- `:wshada! <path>` - writes to shada file
+- `:rshada! <path>` - reads from shada file
+- `:mkview <name>` - creates a view
+- `:mkview <name>` - loads a view
 
 ## Regex
 
-- `:g/pattern/d` remove lines matching pattern
-- `:g!/pattern/d` remove lines that do NOT match
-- `.\{-}` not greedy version of `.*`
-- `&` inserts the matched text in a replacement pattern
+- `:g/pattern/d` - remove lines matching pattern
+- `:g!/pattern/d` - remove lines that do NOT match
+- `.\{-}` - not greedy version of `.*`
+- `&` - inserts the matched text in a replacement pattern
 
 ## Command-line
 
-- `<C-b>` cursor to begin of command-line
-- `<C-e>` cursor to end of command-line
+- `<C-b>` - cursor to begin of command-line
+- `<C-e>` - cursor to end of command-line
 
 ## Ranges
 
-- `:*` uses last visual area after visual mode has already ended
+- `:*` - uses last visual area after visual mode has already ended
 
 ## Tips
 
-- `v<text-object><Esc>` to go to the text object
-- `:verbose set <value>?` get which file changes a variable
-- `:'<,'>t'a` to copy selection last selection under mark `a`
+- `v<text-object><Esc>` - to go to the text object
+- `:verbose set <value>?` - get which file changes a variable
+- `:'<,'>t'a` - to copy selection last selection under mark `a`
 
 [All NeoVim mappings](https://neovim.io/doc/user/vimindex.html)
