@@ -11,10 +11,11 @@
 - `ga` - information about a character under cursor
 - `gU{motion}` - convert to uppercase
 - `gu{motion}` - convert to lowercase
-- `<C-u>` - (insert mode) undo treated like an operation (u) reverses it
+- `<C-u>` - (insert mode) delete till the start of the line
 - `<C-a>` - increment number
 - `<C-x>` - decrement number
 - `<C-g>` - print full file path
+- `<C-r>{regname}` - (command mode) insert the contents of a register
 - `o` - jump between the start and the end of a visual selection
 - `q{A-Z}` - append to a macro
 
