@@ -15,7 +15,6 @@
 - `<C-a>` - increment number
 - `<C-x>` - decrement number
 - `<C-g>` - print full file path
-- `<C-r>{regname}` - (command mode) insert the contents of a register
 - `o` - jump between the start and the end of a visual selection
 - `q{A-Z}` - append to a macro
 
@@ -180,6 +179,7 @@
 
 - `<C-b>` - cursor to begin of command-line
 - `<C-e>` - cursor to end of command-line
+- `<C-r>{register}` - insert the contents of a numbered or named register
 - `:!{cmd}` - execute `{cmd}`
 - `:r!{cmd}` - execute `{cmd}` and insert its standard output below the cursor
 
