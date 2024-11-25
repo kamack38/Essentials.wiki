@@ -160,13 +160,13 @@
 
 ## Sessions
 
-- `:mksession <path>` - creates a session file
-- `:source <path>` - reads a session file
-- `-S <path>` - lods a session (cmdline option)
-- `:wshada! <path>` - writes to shada file
-- `:rshada! <path>` - reads from shada file
-- `:mkview <name>` - creates a view
-- `:mkview <name>` - loads a view
+- `:mksession [file]` - creates a session file
+- `:source [file]` - reads a session file
+- `-S [file]` - lods a session (cmdline option)
+- `:wshada! [file]` - writes to shada file
+- `:rshada! [file]` - reads from shada file
+- `:mkview [file]` - creates a view
+- `:loadview [file]` - loads a view
 
 ## Regex
 
