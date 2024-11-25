@@ -180,6 +180,8 @@
 
 - `<C-b>` - cursor to begin of command-line
 - `<C-e>` - cursor to end of command-line
+- `:!{cmd}` - execute `{cmd}`
+- `:r!{cmd}` - execute `{cmd}` and insert its standard output below the cursor
 
 ## Ranges
 
