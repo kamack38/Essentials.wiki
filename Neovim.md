@@ -192,5 +192,6 @@
 - `v<text-object><Esc>` - to go to the text object
 - `:verbose set <value>?` - get which file changes a variable
 - `:'<,'>t'a` - to copy last selection under mark `a`
+- `:s/someWord/\r/` - replace _someWord_ with new line
 
 [All NeoVim mappings](https://neovim.io/doc/user/vimindex.html)
