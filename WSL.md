@@ -181,3 +181,89 @@ In PowerShell as administrator
 $remoteport = bash.exe -c "ifconfig eth0 | grep 'inet '"
 netsh interface portproxy add v4tov4 listenport=3390 listenaddress=0.0.0.0 connectport=3390 connectaddress=$remoteport
 ```
+
+# Setting up an SSH server
+
+## Install SSH Server
+
+```bash
+sudo apt remove openssh-server
+sudo apt install openssh-server
+```
+
+## Enable password login (optional)
+
+1. Edit the sshd_config file by running the command
+   `sudo vim /etc/ssh/sshd_config`
+2. In the sshd_config file:
+   - Change `PasswordAuthentication` to yes
+   - Add your login user to the bottom of the file by using this command:
+     `AllowUsers yourusername`. Don't forget to replace `yourusername` with your
+     actually username.
+   - Do `:wq` to **Save and Exit**
+
+## Start or restart the SSH service
+
+- Check the status of the ssh service:
+
+```bash
+service ssh status
+```
+
+- Start ssh server
+
+```bash
+sudo service ssh start
+```
+
+- Restart ssh server
+
+```bash
+sudo service ssh --full-restart
+```
+
+## Allow SSH service to start without password
+
+1. Edit visudo
+
+```bash
+sudo visudo
+```
+
+2. Add the following line
+
+```bash
+%sudo ALL=NOPASSWD: /usr/sbin/sshd
+```
+
+after `%sudo ALL=(ALL:ALL) ALL`
+
+You can test that you don't need a sudo password when you start ssh by running
+sudo service ssh --full-restart (if ssh is already running) or sudo service ssh
+start(if ssh is not running)
+
+## Add port forward rule
+
+Now you need to set up port forwarding to be able to connect to your WSL server
+and not interfere in any SSH Servers on your Windows machine.
+
+> **Note:** You **DO NOT** need to do this if you don't have any SSH servers on
+> your Windows machine
+
+- `listenport=` - could be any opened and unused port
+- `connectport` - is your ssh server port on WSL (by default 22)
+- `connectaddress=` - is your WSL address
+  (`ip addr | grep 'eth0' | grep 'inet ' | awk '{print $2}'`). From
+  `WSL Build 18945` you can simply use `localhost`.
+
+- Example :
+
+```powershell
+netsh interface portproxy add v4tov4 listenport=8080 listenaddress=0.0.0.0 connectport=22 connectaddress=localhost
+```
+
+## Test SSH Connection
+
+```powershell
+ssh username@your_computers_ipv4
+```
