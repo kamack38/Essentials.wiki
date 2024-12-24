@@ -16,6 +16,7 @@
 - `sudo systemctl daemon-reload` reload systemd services
 - `systemctl --user restart wireplumber pipewire pipewire-pulse` restart sound
   services
+- `rsync -avu --delete "/home/user/from" "/home/user/to"` sync two directories
 
 ## Archlinux
 

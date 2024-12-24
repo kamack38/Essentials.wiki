@@ -181,10 +181,3 @@ In PowerShell as administrator
 $remoteport = bash.exe -c "ifconfig eth0 | grep 'inet '"
 netsh interface portproxy add v4tov4 listenport=3390 listenaddress=0.0.0.0 connectport=3390 connectaddress=$remoteport
 ```
-
-# Linux Filesystem
-
-## BTRFS Support
-
-To edit and read files on a btrfs filesystem via the windows explorer install
-the [winbtrfs](https://github.com/maharmstone/btrfs) driver
