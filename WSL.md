@@ -64,7 +64,7 @@ The work around is to use a script that does :
 4. Remove previously added firewall rules
 5. Add new Firewall Rules
 
-## _Configuration_
+## Configuration
 
 The script must be run at login ,under highest privileges to work, and
 Powershell must be allowed to run external sources.
@@ -135,7 +135,7 @@ sudo apt install -y xfce4-goodies
 sudo apt install -y ifconfig
 ```
 
-## _Configuration_
+## Configuration
 
 ```bash
 sudo cp /etc/xrdp/xrdp.ini /etc/xrdp/xrdp.ini.bak
