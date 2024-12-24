@@ -1,9 +1,47 @@
 # Linux and Windows interoperability
 
-## BTRFS Support
+## Reading Linux filesystem
+
+### BTRFS Support
 
 To edit and read files on a btrfs filesystem via the windows explorer install
 the [winbtrfs](https://github.com/maharmstone/btrfs) driver
+
+### Decrypting filesystem
+
+To decrypt LUKS encrypted filesystem on Windows you can use WSL and
+`cryptsetup`. More information you can find
+[here](https://gist.github.com/d4v3y0rk/e19d346ec9836b4811d4fecc1e1d5d64) but
+this information may not be up to date.
+
+## Reading Windows filesystem
+
+### Reading from BitLocker encrypted device
+
+#### Using dislocker
+
+Follow the README at [dislocker](https://github.com/Aorimn/dislocker/).
+
+#### Using cryptsetup
+
+To open:
+
+```bash
+sudo cryptsetup open --type bitlk /dev/sdb1 encrypt_shared
+sudo mkdir /mnt/shared
+sudo mount -t ntfs3 /dev/mapper/encrypt_shared /mnt/shared
+```
+
+To close:
+
+```bash
+sudo umount /mnt/shared
+sudo cryptsetup close encrypt_shared
+```
+
+[cryptsetup man page](https://www.man7.org/linux/man-pages/man8/cryptsetup.8.html#BITLK_(WINDOWS_BITLOCKER_COMPATIBLE)_EXTENSION)
+
+[auto mount and more](https://www.reddit.com/r/ManjaroLinux/comments/trejc3/how_to_mount_a_bitlocker_ntfs_partition_with/)
 
 ## Bluetooth
 
@@ -12,6 +50,23 @@ Linux install so that they are consistent with what Windows is using. To do this
 install and setup [bt-dualboot](https://github.com/x2es/bt-dualboot) on Linux.
 
 [Read more on ArchWiki](https://wiki.archlinux.org/title/Bluetooth#Dual_boot_pairing)
+
+## Booting directly to Windows
+
+To set Windows as the default boot entry only for the next boot you can use
+`grub-reboot`.
+
+First of all get the number of the boot entry you want to boot into:
+
+```bash
+sudo grep -i "menuentry '" /boot/grub/grub.cfg
+```
+
+Then run the `grub-reboot` and reboot:
+
+```bash
+sudo grub-reboot 4 && reboot
+```
 
 ## Secure boot
 
