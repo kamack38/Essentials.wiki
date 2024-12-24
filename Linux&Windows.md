@@ -73,6 +73,8 @@ sudo grub-reboot 4 && reboot
 To setup secure boot on ArchLinux or any of its derivatives follow
 [this page](https://wiki.cachyos.org/configuration/secure_boot_setup/).
 
+[Read more on ArchWiki](https://wiki.archlinux.org/title/Unified_Extensible_Firmware_Interface/Secure_Boot)
+
 ## Hibernation
 
 When dual booting Windows and Linux remember to not mount and filesystem as
