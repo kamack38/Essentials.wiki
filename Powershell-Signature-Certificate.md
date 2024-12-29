@@ -33,7 +33,7 @@ Set-AuthenticodeSignature -Certificate:$cert -FilePath:"$fileToSign"
 Get-AuthenticodeSignature -FilePath "$fileToSign"
 ```
 
-## Export
+## Export PFX certificate
 
 ```powershell
 $mypwd = ConvertTo-SecureString -String "1234" -Force -AsPlainText
@@ -45,4 +45,10 @@ Get-ChildItem -Path $cert | Export-PfxCertificate -FilePath C:\mypfx.pfx -Passwo
 ```powershell
 $cert = Get-ChildItem -Path $cert
 Export-Certificate -Cert $cert -FilePath c:\certs\user.cer
+```
+
+## Import PFX certificate
+```powershell
+$mypwd = ConvertTo-SecureString -String "1234" -Force -AsPlainText
+Import-PfxCertificate $cert -CertStoreLocation Cert:\CurrentUser\Root -Password $mypwd
 ```
