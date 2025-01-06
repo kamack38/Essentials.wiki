@@ -18,6 +18,10 @@
   services
 - `rsync -avu --delete "/home/user/from" "/home/user/to"` sync two directories
 
+## Filesystem
+
+- `mount -o remount -a` - remount [a]ll filesystems as defined in `/etc/fstab`
+
 ## Archlinux
 
 - `pacman -F <name>` find which package provides a specified binary
