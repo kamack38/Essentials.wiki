@@ -69,3 +69,26 @@ context.exec = [
     { path = "pactl"  args = "load-module module-combine-sink" }
 ]
 ```
+
+## Dolphin
+
+### Fixing file search
+
+```bash
+chmod -R 700 ~/.local/share/baloo
+balooctl6 disable
+balooctl6 purge
+balooctl6 enable
+touch ~/.local/share/baloo/index
+```
+
+### Fixing the "open with" prompt
+
+```bash
+sudo pacman -S archlinux-xdg-menu
+
+# Set this globally
+XDG_MENU_PREFIX=arch- kbuildsycoca6
+```
+
+[Source](https://github.com/prasanthrangan/hyprdots/issues/1406)
