@@ -45,6 +45,14 @@ ffmpeg -i input_file -vn -f mp3 output_file
 ffmpeg -i video_file -i subtitles_file -c copy -c:s mov_text -metadata:s:s:1 language=eng output_file
 ```
 
+## yt-dlp
+
+### Download only audio
+
+```bash
+yt-dlp -x --audio-format mp3
+```
+
 ## Tricks
 
 - `ctrl+z` suspend current job (make a program run in a background)
