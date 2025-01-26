@@ -85,3 +85,9 @@ ESP partitions on seperate physical drives (there can only be one ESP partition
 on one drive) though it's not recommended because of potential data loss.
 
 [Read more on ArchWiki](https://wiki.archlinux.org/title/Dual_boot_with_Windows#Disable_Fast_Startup_and_enable_hibernation)
+
+## Windows apps on Linux
+
+- [Affinity Apps](https://github.com/Twig6943/AffinityOnLinux)
+- [MS Office](https://github.com/tazihad/msoffice-bottle) (2010, 2013 and 2016
+  in Bottles)
