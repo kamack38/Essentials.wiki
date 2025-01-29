@@ -104,7 +104,7 @@ XDG_MENU_PREFIX=arch- kbuildsycoca6
 The following packages are required:
 
 ```
-android-sdkjdk17-openjdkandroid-sdk-platform-toolsandroid-sdk-build-toolsandroid-toolsandroid-sdk-cmdline-tools-latestgradleandroid-studioandroid-platformandroid-emulator
+android-sdk jdk17-openjdk android-sdk-platform-tools android-sdk-build-tools android-tools android-sdk-cmdline-tools-latest gradle android-studio android-platform android-emulator
 ```
 
 If you're still having issues check the permissions on `/opt/android-sdk` and
