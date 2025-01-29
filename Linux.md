@@ -99,4 +99,15 @@ sudo pacman -S archlinux-xdg-menu
 XDG_MENU_PREFIX=arch- kbuildsycoca6
 ```
 
+## Android app development
+
+The following packages are required:
+
+```
+android-sdkjdk17-openjdkandroid-sdk-platform-toolsandroid-sdk-build-toolsandroid-toolsandroid-sdk-cmdline-tools-latestgradleandroid-studioandroid-platformandroid-emulator
+```
+
+If you're still having issues check the permissions on `/opt/android-sdk` and
+unset custom `$ANDROID_HOME`
+
 [Source](https://github.com/prasanthrangan/hyprdots/issues/1406)
