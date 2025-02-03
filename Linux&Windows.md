@@ -91,4 +91,4 @@ on one drive) though it's not recommended because of potential data loss.
 - [Affinity Apps](https://github.com/Twig6943/AffinityOnLinux)
 - [MS Office](https://github.com/tazihad/msoffice-bottle) (2010, 2013 and 2016
   in Bottles)
-- [Adobe Photoshop](https://github.com/mhzen/bottles-photoshop) (CC 2024)
+- [Adobe Photoshop](https://github.com/mhzen/bottles-photoshop) (CC 2024 in Bottles)
