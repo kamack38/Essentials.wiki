@@ -25,6 +25,7 @@
 ## Archlinux
 
 - `pacman -F <name>` find which package provides a specified binary
+- `pacman -Ql <name>` list all files installed by a package
 - `pacman -Rns (pacman -Qtdq)` clean orphans
 - `pacman -Rdd <name>` remove a package without removing packages that require
   it
