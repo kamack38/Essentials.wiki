@@ -58,6 +58,7 @@ yt-dlp -x --audio-format mp3
 
 - `ctrl+z` suspend current job (make a program run in a background)
 - `fg` bring most recently suspended or running background job to foreground
+- `bear -- make` generate `compile_commands.json` from a compile command
 
 ## Pipewire
 
