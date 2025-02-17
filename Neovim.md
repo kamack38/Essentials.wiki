@@ -187,6 +187,14 @@
 
 - `:*` - uses last visual area after visual mode has already ended
 
+## Repeats
+
+- `.` - repeats last change
+- `,` - repeats latest f, t, F or T
+- `@:` - repeats last command-line
+
+[See more](https://neovim.io/doc/user/repeat.html)
+
 ## Tips
 
 - `v<text-object><Esc>` - to go to the text object
