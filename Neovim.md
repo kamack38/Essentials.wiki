@@ -190,7 +190,8 @@
 ## Repeats
 
 - `.` - repeats last change
-- `,` - repeats latest f, t, F or T
+- `;` - repeats latest f, t, F or T
+- `,` - repeats latest f, t, F or T in opposite direction
 - `@:` - repeats last command-line
 
 [See more](https://neovim.io/doc/user/repeat.html)
