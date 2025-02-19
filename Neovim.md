@@ -182,6 +182,7 @@
 - `<C-r>{register}` - insert the contents of a numbered or named register
 - `:!{cmd}` - execute `{cmd}`
 - `:r!{cmd}` - execute `{cmd}` and insert its standard output below the cursor
+- `'<,'>w !{cmd}` - pass selection to `{cmd}` and print its output in viminfo
 
 ## Ranges
 
