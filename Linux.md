@@ -112,4 +112,13 @@ android-sdk jdk17-openjdk android-sdk-platform-tools android-sdk-build-tools and
 If you're still having issues check the permissions on `/opt/android-sdk` and
 unset custom `$ANDROID_HOME`
 
+Fixing permissions:
+
+```bash
+sudo groupadd android
+sudo usermod -a -G android $(whoami)
+sudo chown -R root:android /opt/android-sdk
+sudo chmod -R g=u /opt/android-sdk
+```
+
 [Source](https://github.com/prasanthrangan/hyprdots/issues/1406)
