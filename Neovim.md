@@ -35,7 +35,7 @@
 - `m{` - move to the previous bookmark having the same type as the bookmark
   under the cursor
 
-## Surrond (via nvim-surround)
+## Surround (via nvim-surround)
 
 - `ys{motion}{char}` - surrounds a _{motion}_ with a _{char}_
 - `ds{char}` - delete a _{char}_ surround
@@ -162,7 +162,7 @@
 
 - `:mksession [file]` - creates a session file
 - `:source [file]` - reads a session file
-- `-S [file]` - lods a session (cmdline option)
+- `-S [file]` - loads a session (cmdline option)
 - `:wshada! [file]` - writes to shada file
 - `:rshada! [file]` - reads from shada file
 - `:mkview [file]` - creates a view
@@ -204,4 +204,4 @@
 - `:'<,'>t'a` - to copy last selection under mark `a`
 - `:s/someWord/\r/` - replace _someWord_ with new line
 
-[All NeoVim mappings](https://neovim.io/doc/user/vimindex.html)
+[All Neovim mappings](https://neovim.io/doc/user/vimindex.html)
