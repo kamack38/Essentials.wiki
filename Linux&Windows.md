@@ -10,9 +10,9 @@ the [winbtrfs](https://github.com/maharmstone/btrfs) driver
 ### Decrypting filesystem
 
 To decrypt LUKS encrypted filesystem on Windows you can use WSL and
-`cryptsetup`. More information you can find
-[here](https://gist.github.com/d4v3y0rk/e19d346ec9836b4811d4fecc1e1d5d64) but
-this information may not be up to date.
+`cryptsetup`. You can find more information
+[here](https://gist.github.com/d4v3y0rk/e19d346ec9836b4811d4fecc1e1d5d64) but it
+may not be up to date.
 
 ## Reading Windows filesystem
 
@@ -91,4 +91,5 @@ on one drive) though it's not recommended because of potential data loss.
 - [Affinity Apps](https://github.com/Twig6943/AffinityOnLinux)
 - [MS Office](https://github.com/tazihad/msoffice-bottle) (2010, 2013 and 2016
   in Bottles)
-- [Adobe Photoshop](https://github.com/mhzen/bottles-photoshop) (CC 2024 in Bottles)
+- [Adobe Photoshop](https://github.com/mhzen/bottles-photoshop) (CC 2024 in
+  Bottles)
