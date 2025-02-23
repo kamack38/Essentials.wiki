@@ -93,3 +93,5 @@ on one drive) though it's not recommended because of potential data loss.
   in Bottles)
 - [Adobe Photoshop](https://github.com/mhzen/bottles-photoshop) (CC 2024 in
   Bottles)
+- [Winapps](https://github.com/winapps-org/winapps) - Runs Windows apps via a VM
+  or a Docker container with the help of RDP.
