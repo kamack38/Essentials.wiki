@@ -101,6 +101,8 @@ sudo pacman -S archlinux-xdg-menu
 XDG_MENU_PREFIX=arch- kbuildsycoca6
 ```
 
+[Source](https://github.com/prasanthrangan/hyprdots/issues/1406)
+
 ## Android app development
 
 The following packages are required:
@@ -120,5 +122,3 @@ sudo usermod -a -G android $(whoami)
 sudo chown -R root:android /opt/android-sdk
 sudo chmod -R g=u /opt/android-sdk
 ```
-
-[Source](https://github.com/prasanthrangan/hyprdots/issues/1406)
