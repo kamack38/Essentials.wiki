@@ -20,3 +20,11 @@
 ```bash
 gpg --keyserver keyserver.ubuntu.com --send-keys KEY_ID
 ```
+
+## Fetching a public key from a smart card
+
+```bash
+gpg --card-edit
+gpg> fetch
+gpg> quit
+```
