@@ -122,3 +122,19 @@ sudo usermod -a -G android $(whoami)
 sudo chown -R root:android /opt/android-sdk
 sudo chmod -R g=u /opt/android-sdk
 ```
+
+### APK decompilation
+
+```bash
+paru -S jadx jadx-gui-desktop
+```
+
+### Traffic inspection
+
+```bash
+paru -S httptoolkit-bin
+```
+
+Create an AVD with `Pixel 8` and
+`Triamisu x86_64 API 33 Android 13.0 (Google APIs)` (worked form me the best).
+Then start httptoolkit and follow in-app instructions.
