@@ -19,3 +19,8 @@
 
 [This](https://rayliu.blog/agui-a-guide-to-how-to-install-googles-alphageometry-and-experiment-with-ui/)
 article describes how to set it up inside a docker container
+
+## Pdf
+
+- [OCRmyPDF](https://github.com/ocrmypdf/OCRmyPDF) - adds an OCR text layer to
+  scanned PDF files, allowing them to be searched
