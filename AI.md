@@ -24,3 +24,8 @@ article describes how to set it up inside a docker container
 
 - [OCRmyPDF](https://github.com/ocrmypdf/OCRmyPDF) - adds an OCR text layer to
   scanned PDF files, allowing them to be searched
+
+## OCR
+
+- [Frog](https://github.com/tenderowl/frog/) - Intuitive text extraction tool
+  for GNOME. Can extract text from any image, video, QR Code and etc.
