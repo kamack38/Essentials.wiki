@@ -17,6 +17,7 @@
 - `<C-g>` - print full file path
 - `o` - jump between the start and the end of a visual selection
 - `q{A-Z}` - append to a macro
+- `*` - searches forward for the word nearest to the cursor
 
 ## Marks (via yehuohan/marks.nvim)
 
