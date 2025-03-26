@@ -44,8 +44,16 @@ You can view the whole Yubikey Guide at
 
 ## Fetching a public key from a smart card
 
+- Fetching manually:
+
 ```bash
 gpg --card-edit
 gpg> fetch
 gpg> quit
+```
+
+- Fetching by automatically passing the fetch command
+
+```bash
+echo "fetch" | gpg --command-fd=0 --pinentry-mode=loopback --card-edit
 ```
