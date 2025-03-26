@@ -52,7 +52,8 @@ gpg> fetch
 gpg> quit
 ```
 
-- Fetching by automatically passing the fetch command
+- Fetching by automatically passing the fetch command (this will read the
+  commands from stdin)
 
 ```bash
 echo "fetch" | gpg --command-fd=0 --pinentry-mode=loopback --card-edit
