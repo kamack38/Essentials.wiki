@@ -132,6 +132,7 @@
 - `<C-]>`, `K` - jump to a tag
 - `<C-o>` - move backwards through the jump list
 - `<C-i>` - move forward through the jump list
+- `[[` and `]]` - jumps between shell prompts in `:terminal`
 
 ## Splits
 
