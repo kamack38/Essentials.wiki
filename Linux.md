@@ -54,6 +54,30 @@ ffmpeg -i video_file -i subtitles_file -c copy -c:s mov_text -metadata:s:s:1 lan
 yt-dlp -x --audio-format mp3
 ```
 
+## Snapper
+
+### List configs
+
+```bash
+snapper list-configs
+```
+
+### List snapshots for a config
+
+```bash
+sudo snapper -c <config> list
+```
+
+### Undo changes
+
+```bash
+sudo snapper -v -c root undochange <snapshot id to restore from>..<current snapshot id>
+```
+
+> [!TIP]
+> Snapper (at least for me) automatically creates a snapshot of the current
+> system with id `0`.
+
 ## Tricks
 
 - `ctrl+z` suspend current job (make a program run in a background)
