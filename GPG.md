@@ -58,3 +58,21 @@ gpg> quit
 ```bash
 echo "fetch" | gpg --command-fd=0 --pinentry-mode=loopback --card-edit
 ```
+
+# SSH
+
+- To use GPG for SSH authentication you have to set the SSH socket. You can add
+  the code below to your `.bashrc` file
+
+```bash
+export GPG_TTY=$(tty)
+export SSH_AUTH_SOCK=$(gpgconf --list-dirs agent-ssh-socket)
+gpgconf --launch gpg-agent
+gpg-connect-agent updatestartuptty /bye > /dev/null
+```
+
+- The ssh public SSH key can be exported using the command below
+
+```bash
+gpg --export-ssh-key <key-id>
+```
