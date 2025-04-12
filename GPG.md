@@ -59,6 +59,36 @@ gpg> quit
 echo "fetch" | gpg --command-fd=0 --pinentry-mode=loopback --card-edit
 ```
 
+## Moving a secret key to a smart card
+
+```bash
+gpg --exprert --edit-key <key-id>
+gpg> key 1
+gpg> keytocard
+# When moving a key remember to chose the correct slot
+gpg> key 1
+# Do the same for each key (remember to deselect it after moving it to card)
+gpg> save
+```
+
+## Removing a key from a smartcard
+
+I haven't found a way to remove a key from a smartcard. The only way is to reset
+it to factory settings.
+
+```bash
+gpg --edit-card
+gpg> admin
+gpg> factory-reset
+```
+
+Yubikey defaults:
+
+- **PIN**: `123456`
+- **Admin PIN**: `12345678`
+
+[Useful article](https://gist.github.com/ageis/14adc308087859e199912b4c79c4aaa4)
+
 # SSH
 
 - To use GPG for SSH authentication you have to set the SSH socket. You can add
