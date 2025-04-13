@@ -207,3 +207,4 @@
 - `:s/someWord/\r/` - replace _someWord_ with new line
 
 [All Neovim mappings](https://neovim.io/doc/user/vimindex.html)
+[Signing Git commits in NeoVim](https://sbulav.github.io/vim/neovim-signing-git-commits/)
