@@ -4,6 +4,7 @@
 - `:f ./newfile` - copy currently opened file and give it a new name
 - `:e %:h/file` - edit a file relative to the currently opened buffer parent
   directory
+- `:cq` - quits Neovim with 1 error code (useful for aborting git commits)
 - `:reg` - show contents of the registers
 - `:%!` - filter the entire buffer through an external command
 - `gp` - selects the pasted text (custom)
