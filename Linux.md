@@ -169,3 +169,19 @@ Then start httptoolkit and follow in-app instructions.
 
 Follow instrcutinons on
 [Diolinux/PhotoGIMP](https://github.com/Diolinux/PhotoGIMP)
+
+## Markdown
+
+### Converting to PDF using pandoc and Latex
+
+First install the requirements
+
+```bash
+pacman -S pandoc-cli texlive-latex texlive-basic texlive-latexrecommended texlive-fontsrecommended
+```
+
+And then compile it
+
+```bash
+pandoc file.md -o output.pdf
+```
