@@ -3,19 +3,16 @@
 - `shred <file>` overwrite some file with random content and delete it
 
 > [!WARNING]
-> This does not work on COW filesystems file BTRFS, ZFS and BCacheFS. COW can be
-> disabled for a single file using `chattr +C /dir/file`
+> This does not work on COW filesystems file BTRFS, ZFS and BCacheFS. COW can be disabled for a
+> single file using `chattr +C /dir/file`
 
 - `basename/dirname <path>` get the basename/dirname of the path
-- `journalctl -p 3 -xb` show system errors and add e\[x\]planations for current
-  \[b\]oot
+- `journalctl -p 3 -xb` show system errors and add e\[x\]planations for current \[b\]oot
 - `sudoedit` edit files as a super user using specified `$EDITOR`
-- `sudo udevadm control --reload-rules && sudo udevadm trigger` reload udev
-  rules
+- `sudo udevadm control --reload-rules && sudo udevadm trigger` reload udev rules
 - `gpg-connect-agent reloadagent /bye` reload gpg-agent
 - `sudo systemctl daemon-reload` reload systemd services
-- `systemctl --user restart wireplumber pipewire pipewire-pulse` restart sound
-  services
+- `systemctl --user restart wireplumber pipewire pipewire-pulse` restart sound services
 - `rsync -avu --delete "/home/user/from" "/home/user/to"` sync two directories
 
 ## Filesystem
@@ -27,8 +24,7 @@
 - `pacman -F <name>` find which package provides a specified binary
 - `pacman -Ql <name>` list all files installed by a package
 - `pacman -Rns (pacman -Qtdq)` clean orphans
-- `pacman -Rdd <name>` remove a package without removing packages that require
-  it
+- `pacman -Rdd <name>` remove a package without removing packages that require it
 - `pacman -Sc` clean cache
 - `makepkg --printsrcinfo > .SRCINFO` generate .SRCINFO for a package
 
@@ -75,8 +71,7 @@ sudo snapper -v -c root undochange <snapshot id to restore from>..<current snaps
 ```
 
 > [!TIP]
-> Snapper (at least for me) automatically creates a snapshot of the current
-> system with id `0`.
+> Snapper (at least for me) automatically creates a snapshot of the current system with id `0`.
 
 ## Tricks
 
@@ -135,8 +130,8 @@ The following packages are required:
 android-sdk jdk17-openjdk android-sdk-platform-tools android-sdk-build-tools android-tools android-sdk-cmdline-tools-latest gradle android-studio android-platform android-emulator
 ```
 
-If you're still having issues check the permissions on `/opt/android-sdk` and
-unset custom `$ANDROID_HOME`
+If you're still having issues check the permissions on `/opt/android-sdk` and unset custom
+`$ANDROID_HOME`
 
 Fixing permissions:
 
@@ -159,16 +154,14 @@ paru -S jadx jadx-gui-desktop
 paru -S httptoolkit-bin
 ```
 
-Create an AVD with `Pixel 8` and
-`Triamisu x86_64 API 33 Android 13.0 (Google APIs)` (worked form me the best).
-Then start httptoolkit and follow in-app instructions.
+Create an AVD with `Pixel 8` and `Triamisu x86_64 API 33 Android 13.0 (Google APIs)` (worked form me
+the best). Then start httptoolkit and follow in-app instructions.
 
 ## Gimp
 
 ### Make Gimp look more like photoshop
 
-Follow instrcutinons on
-[Diolinux/PhotoGIMP](https://github.com/Diolinux/PhotoGIMP)
+Follow instrcutinons on [Diolinux/PhotoGIMP](https://github.com/Diolinux/PhotoGIMP)
 
 ## Markdown
 
@@ -184,4 +177,15 @@ And then compile it
 
 ```bash
 pandoc file.md -o output.pdf
+```
+
+## SystemD
+
+### Disable power button
+
+Go to `/etc/systemd/logind.conf` and uncomment:
+
+```
+HandlePowerKey=ignore
+PowerKeyIgnoreInhibited=yes
 ```
