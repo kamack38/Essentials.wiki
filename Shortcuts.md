@@ -104,7 +104,7 @@ Windows Search
 | <kbd>Alt</kbd> + <kbd>🡠</kbd>                     | View the previous folder                                |
 | <kbd>Alt</kbd> + <kbd>Enter</kbd>                 | Open the Properties' dialog box for the selected item   |
 
-## Browser
+## Web browser
 
 | Name                                              | Function                         |
 | ------------------------------------------------- | -------------------------------- |
@@ -116,6 +116,9 @@ Windows Search
 | <kbd>Shift</kbd> + <kbd>Esc</kbd>                 | Open Task Manager                |
 | <kbd>Ctrl</kbd> + <kbd>K</kbd>                    | Focus address bar for web search |
 | <kbd>Ctrl</kbd> + <kbd>L</kbd>                    | Focus address bar                |
+
+- [Firefox Shortcuts](https://support.mozilla.org/en-US/kb/keyboard-shortcuts-perform-firefox-tasks-quickly)
+- [Chrome Shortcuts](https://support.google.com/chrome/answer/157179)
 
 ## Google Translate
 
