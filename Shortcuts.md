@@ -106,20 +106,22 @@ Windows Search
 
 ## Browser
 
-| Name                                              | Function          |
-| ------------------------------------------------- | ----------------- |
-| <kbd>Ctrl</kbd> + <kbd>N</kbd>                    | Open New Window   |
-| <kbd>Ctrl</kbd> + <kbd>T</kbd>                    | Open New Tab      |
-| <kbd>Ctrl</kbd> + <kbd>W</kbd>                    | Close Tab         |
-| <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>T</kbd> | Open Closed Tab   |
-| Middle Click / <kbd>Ctrl</kbd> + Left Click       | Open in a New Tab |
-| <kbd>Shift</kbd> + <kbd>Esc</kbd>                 | Open Task Manager |
+| Name                                              | Function                         |
+| ------------------------------------------------- | -------------------------------- |
+| <kbd>Ctrl</kbd> + <kbd>N</kbd>                    | Open New Window                  |
+| <kbd>Ctrl</kbd> + <kbd>T</kbd>                    | Open New Tab                     |
+| <kbd>Ctrl</kbd> + <kbd>W</kbd>                    | Close Tab                        |
+| <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>T</kbd> | Open Closed Tab                  |
+| Middle Click / <kbd>Ctrl</kbd> + Left Click       | Open in a New Tab                |
+| <kbd>Shift</kbd> + <kbd>Esc</kbd>                 | Open Task Manager                |
+| <kbd>Ctrl</kbd> + <kbd>K</kbd>                    | Focus address bar for web search |
+| <kbd>Ctrl</kbd> + <kbd>L</kbd>                    | Focus address bar                |
 
 ## Google Translate
 
-| Key                                               | Function                   |
-| ------------------------------------------------- | -------------------------- |
-| <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>S</kbd> | Switch Translated Language |
+| Key                                               | Function                 |
+| ------------------------------------------------- | ------------------------ |
+| <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>S</kbd> | Swap Translated Language |
 
 ## GitHub
 
