@@ -88,3 +88,9 @@
 | <kbd>g</kbd> <kbd>b</kbd>      | Go to Projects             |
 | <kbd>g</kbd> <kbd>w</kbd>      | Go to Wiki                 |
 | <kbd>g</kbd> <kbd>g</kbd>      | Go to Discussions          |
+
+## Kitty
+
+| Key bind                         | Function                |
+| -------------------------------- | ----------------------- |
+| <kbd>Ctrl</kbd>Shift<kbd>H</kbd> | Open scrollback history |
