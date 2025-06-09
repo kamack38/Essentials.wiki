@@ -67,6 +67,7 @@
 
 - [Firefox Shortcuts](https://support.mozilla.org/en-US/kb/keyboard-shortcuts-perform-firefox-tasks-quickly)
 - [Chrome Shortcuts](https://support.google.com/chrome/answer/157179)
+- [Vimium Bindings](https://github.com/philc/vimium#keyboard-bindings)
 
 ## Google Translate
 
