@@ -11,8 +11,6 @@
 - `sudoedit` edit files as a super user using specified `$EDITOR`
 - `sudo udevadm control --reload-rules && sudo udevadm trigger` reload udev rules
 - `gpg-connect-agent reloadagent /bye` reload gpg-agent
-- `sudo systemctl daemon-reload` reload systemd services
-- `systemctl --user restart wireplumber pipewire pipewire-pulse` restart sound services
 - `rsync -avu --delete "/home/user/from" "/home/user/to"` sync two directories
 
 ## Filesystem
@@ -97,6 +95,12 @@ _~/.config/pipewire/pipewire-pulse.conf_
 context.exec = [
     { path = "pactl"  args = "load-module module-combine-sink" }
 ]
+```
+
+### Restarting sound services
+
+```bash
+systemctl --user restart wireplumber pipewire pipewire-pulse
 ```
 
 ## Dolphin
@@ -188,4 +192,13 @@ Go to `/etc/systemd/logind.conf` and uncomment:
 ```
 HandlePowerKey=ignore
 PowerKeyIgnoreInhibited=yes
+```
+
+### Reload manager configuration
+
+```bash
+sudo systemctl daemon-reload
+
+# Or to reload user configuration
+systemctl --user daemon-reload
 ```
