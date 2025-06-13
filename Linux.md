@@ -154,7 +154,7 @@ paru -S jadx jadx-gui-desktop
 paru -S httptoolkit-bin
 ```
 
-Create an AVD with `Pixel 8` and `Triamisu x86_64 API 33 Android 13.0 (Google APIs)` (worked form me
+Create an AVD with `Pixel 8` and `Triamisu x86_64 API 33 Android 13.0 (Google APIs)` (worked for me
 the best). Then start httptoolkit and follow in-app instructions.
 
 ## Gimp
