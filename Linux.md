@@ -202,3 +202,12 @@ sudo systemctl daemon-reload
 # Or to reload user configuration
 systemctl --user daemon-reload
 ```
+
+## GRUB
+
+### Commands
+
+- `reboot`
+- `halt` - shutdown
+
+[All commands](https://www.gnu.org/software/grub/manual/legacy/Command_002dline-and-menu-entry-commands.html)
