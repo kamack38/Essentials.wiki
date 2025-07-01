@@ -2,8 +2,7 @@
 
 - `:w ++p` - to save a file and create all necessary directories
 - `:f ./newfile` - copy currently opened file and give it a new name
-- `:e %:h/file` - edit a file relative to the currently opened buffer parent
-  directory
+- `:e %:h/file` - edit a file relative to the currently opened buffer parent directory
 - `:cq` - quits Neovim with 1 error code (useful for aborting git commits)
 - `:reg` - show contents of the registers
 - `:%!` - filter the entire buffer through an external command
@@ -32,10 +31,8 @@
 - `` [` ``, `m[` - jump to previous mark
 - `m[0-9]` - set bookmark from group 0-9
 - `dm[0-9]` - remove all bookmarks from group 0-9
-- `m}` - move to the next bookmark having the same type as the bookmark under
-  the cursor
-- `m{` - move to the previous bookmark having the same type as the bookmark
-  under the cursor
+- `m}` - move to the next bookmark having the same type as the bookmark under the cursor
+- `m{` - move to the previous bookmark having the same type as the bookmark under the cursor
 
 ## Surround (via nvim-surround)
 
@@ -147,8 +144,8 @@
 - `<C-W>[count]>` - increase window width
 - `<C-W>[count]<` - decrease window width
 
-- `:vert[ical] {cmd}` - Execute {cmd}. If it contains a command that splits a
-  window, it will be split vertically. (Useful for vertical help)
+- `:vert[ical] {cmd}` - Execute {cmd}. If it contains a command that splits a window, it will be
+  split vertically. (Useful for vertical help)
 
 [See more](https://neovim.io/doc/user/windows.html#_3.-opening-and-closing-a-window)
 [All window commands](https://neovim.io/doc/user/vimindex.html#_2.2-window-commands)
@@ -206,6 +203,7 @@
 - `:verbose set <value>?` - get which file changes a variable
 - `:'<,'>t'a` - to copy last selection under mark `a`
 - `:s/someWord/\r/` - replace _someWord_ with new line
+- `:doautocmd <group> <event>` - run an autocmd group
 
 [All Neovim mappings](https://neovim.io/doc/user/vimindex.html)
 [Signing Git commits in NeoVim](https://sbulav.github.io/vim/neovim-signing-git-commits/)
