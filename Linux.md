@@ -9,7 +9,7 @@
 - `basename/dirname <path>` get the basename/dirname of the path
 - `journalctl -p 3 -xb` show system errors and add e\[x\]planations for current \[b\]oot
 - `sudoedit` edit files as a super user using specified `$EDITOR`
-- `sudo udevadm control --reload-rules && sudo udevadm trigger` reload udev rules
+- `sudo udevadm control --reload && sudo udevadm trigger` reload udev rules
 - `gpg-connect-agent reloadagent /bye` reload gpg-agent
 - `rsync -avu --delete "/home/user/from" "/home/user/to"` sync two directories
 
