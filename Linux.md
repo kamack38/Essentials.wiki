@@ -12,6 +12,7 @@
 - `sudo udevadm control --reload && sudo udevadm trigger` reload udev rules
 - `gpg-connect-agent reloadagent /bye` reload gpg-agent
 - `rsync -avu --delete "/home/user/from" "/home/user/to"` sync two directories
+- `git merge-file merged.txt empty.txt file2.txt` - merge `merged.txt` and `file2.txt`
 
 ## Filesystem
 
