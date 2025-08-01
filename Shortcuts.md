@@ -93,6 +93,12 @@
 
 ## Kitty
 
-| Key bind                         | Function                |
-| -------------------------------- | ----------------------- |
-| <kbd>Ctrl</kbd>Shift<kbd>H</kbd> | Open scrollback history |
+| Key bind                                      | Function                |
+| --------------------------------------------- | ----------------------- |
+| <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>H</kbd> | Open scrollback history |
+
+## Fish
+
+| Key bind                        | Function            |
+| ------------------------------- | ------------------- |
+| <kbd>Shift</kbd>+<kbd>Tab</kbd> | Complete and search |
