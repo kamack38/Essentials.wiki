@@ -11,7 +11,6 @@
 - `ga` - information about a character under cursor
 - `gU{motion}` - convert to uppercase
 - `gu{motion}` - convert to lowercase
-- `<C-u>` - (insert mode) delete till the start of the line
 - `<C-a>` - increment number
 - `<C-x>` - decrement number
 - `<C-g>` - print full file path
@@ -131,6 +130,8 @@
 - `<C-o>` - move backwards through the jump list
 - `<C-i>` - move forward through the jump list
 - `[[` and `]]` - jumps between shell prompts in `:terminal`
+- `H` - jump to the top of the view
+- `L` - jump to the bottom of the view
 
 ## Splits
 
@@ -196,6 +197,11 @@
 - `@:` - repeats last command-line
 
 [See more](https://neovim.io/doc/user/repeat.html)
+
+## Insert mode
+
+- `<C-u>` - delete till the start of the line
+- `<C-o>` - go to normal mode only for the next command
 
 ## Tips
 
