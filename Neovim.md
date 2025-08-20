@@ -132,6 +132,7 @@
 - `[[` and `]]` - jumps between shell prompts in `:terminal`
 - `H` - jump to the top of the view
 - `L` - jump to the bottom of the view
+- `g;` - jump to the last change
 
 ## Splits
 
