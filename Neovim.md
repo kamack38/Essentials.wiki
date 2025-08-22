@@ -204,6 +204,10 @@
 - `<C-u>` - delete till the start of the line
 - `<C-o>` - go to normal mode only for the next command
 
+## Git (using gitsigns)
+
+- `:Gitsigns stage_hunk` - toggle stage the current hunk (works with visual selection)
+
 ## Tips
 
 - `v<text-object><Esc>` - to go to the text object
