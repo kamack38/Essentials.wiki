@@ -215,6 +215,9 @@
 - `:'<,'>t'a` - to copy last selection under mark `a`
 - `:s/someWord/\r/` - replace _someWord_ with new line
 - `:doautocmd <group> <event>` - run an autocmd group
+- `:put x` - to paste the contents of register `x` to current buffer
 
 [All Neovim mappings](https://neovim.io/doc/user/vimindex.html)
 [Signing Git commits in NeoVim](https://sbulav.github.io/vim/neovim-signing-git-commits/)
+
+For differences between NeoVim and Vim, see `:h vim_diff`
