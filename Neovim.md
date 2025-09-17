@@ -18,20 +18,14 @@
 - `q{A-Z}` - append to a macro
 - `*` - searches forward for the word nearest to the cursor
 
-## Marks (via yehuohan/marks.nvim)
+## Marks (via me)
 
 - `mx` - toggle mark 'x' and display it in the leftmost column
-- `m,` - set the next available alphabetical (lowercase) mark
-- `m;` - toggle the next available mark at the current line
 - `dmx` - remove mark 'x'
-- `dm-` - delete all marks on the current line
+- `dm;` - delete all marks on the current line
 - `dm<Space>` - delete all marks in the current buffer
-- `` ]` ``, `m]` - jump to next mark
-- `` [` ``, `m[` - jump to previous mark
-- `m[0-9]` - set bookmark from group 0-9
-- `dm[0-9]` - remove all bookmarks from group 0-9
-- `m}` - move to the next bookmark having the same type as the bookmark under the cursor
-- `m{` - move to the previous bookmark having the same type as the bookmark under the cursor
+- `m]` - jump to next mark
+- `m[` - jump to previous mark
 
 ## Surround (via nvim-surround)
 
