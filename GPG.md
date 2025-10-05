@@ -6,16 +6,26 @@
 gpg --full-generate-key
 ```
 
-## Restore
+## Export
 
-- Firstly, create a backup of the GPG key on the old system
+### Public key
 
 ```bash
-gpg --list-secret-keys
-gpg --export-secret-keys <key-id> > ./private.key
+gpg -k
+gpg --output PublickKey.key --armor --export $KEY_ID
 ```
 
-- Then, on the new system import the exported key
+### Private key
+
+```bash
+gpg -K
+gpg --output Secret.key --armor --export-secret-keys $KEY_ID
+
+# Or subkeys
+gpg --output Secret-Subkeys.key --armor --export-secret-subkeys $KEY_ID
+```
+
+## Import
 
 ```bash
 gpg --import ./private.key
@@ -52,8 +62,7 @@ gpg> fetch
 gpg> quit
 ```
 
-- Fetching by automatically passing the fetch command (this will read the
-  commands from stdin)
+- Fetching by automatically passing the fetch command (this will read the commands from stdin)
 
 ```bash
 echo "fetch" | gpg --command-fd=0 --pinentry-mode=loopback --card-edit
@@ -62,7 +71,7 @@ echo "fetch" | gpg --command-fd=0 --pinentry-mode=loopback --card-edit
 ## Moving a secret key to a smart card
 
 ```bash
-gpg --exprert --edit-key <key-id>
+gpg --expert --edit-key <key-id>
 gpg> key 1
 gpg> keytocard
 # When moving a key remember to chose the correct slot
@@ -73,8 +82,8 @@ gpg> save
 
 ## Removing a key from a smartcard
 
-I haven't found a way to remove a key from a smartcard. The only way is to reset
-it to factory settings.
+I haven't found a way to remove a key from a smartcard. The only way is to reset it to factory
+settings.
 
 ```bash
 gpg --edit-card
@@ -91,8 +100,8 @@ Yubikey defaults:
 
 # SSH
 
-- To use GPG for SSH authentication you have to set the SSH socket. You can add
-  the code below to your `.bashrc` file
+- To use GPG for SSH authentication you have to set the SSH socket. You can add the code below to
+  your `.bashrc` file
 
 ```bash
 export GPG_TTY=$(tty)
