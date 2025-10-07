@@ -25,6 +25,7 @@
 - `pacman -Rns (pacman -Qtdq)` clean orphans
 - `pacman -Rdd <name>` remove a package without removing packages that require it
 - `pacman -Sc` clean cache
+- `pacman -Syu --ignore <pkg>` update the system but skip a package
 - `makepkg --printsrcinfo > .SRCINFO` generate .SRCINFO for a package
 
 ## ffmpeg
