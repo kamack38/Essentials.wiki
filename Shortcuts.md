@@ -99,6 +99,7 @@
 
 ## Fish
 
-| Key bind                        | Function            |
-| ------------------------------- | ------------------- |
-| <kbd>Shift</kbd>+<kbd>Tab</kbd> | Complete and search |
+| Key bind                        | Function                 |
+| ------------------------------- | ------------------------ |
+| <kbd>Shift</kbd>+<kbd>Tab</kbd> | Complete and search      |
+| <kbd>Alt</kbd>+<kbd>S</kbd>     | Toggle "sudo" on command |
