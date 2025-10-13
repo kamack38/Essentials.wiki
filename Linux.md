@@ -13,6 +13,7 @@
 - `gpg-connect-agent reloadagent /bye` reload gpg-agent
 - `rsync -avu --delete "/home/user/from" "/home/user/to"` sync two directories
 - `git merge-file merged.txt empty.txt file2.txt` - merge `merged.txt` and `file2.txt`
+- `flatpak uninstall --unused` - uninstall unused flatpaks
 
 ## Filesystem
 
