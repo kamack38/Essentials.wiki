@@ -112,7 +112,7 @@
 | doubleSquareBrackets   | text enclosed by `[[]]`                                                                    | o: includes the four square brackets     |        `iD`/`aD`         | lua, shell, neorg, markdown     |
 | shellPipe              | segment until/after a pipe character (`\|`)                                                | o: includes the pipe                     |        `iP`/`aP`         | bash, zsh, fish, sh             |
 | pyTripleQuotes         | python strings surrounded by three quotes (regular or f-string)                            | i: excludes the `"""` or `'''`           |        `iy`/`ay`         | python                          |
-| notebookCell           | cell delimited by [double percent comment][jupytext], such as `# %%`                       | o: includes the bottom cell border       |        `iN`/`aN`         | all                             |
+| notebookCell           | cell delimited by _double percent comment_, such as `# %%`                                 | o: includes the bottom cell border       |        `iN`/`aN`         | all                             |
 
 ## Jumping
 
@@ -126,7 +126,9 @@
 - `[[` and `]]` - jumps between shell prompts in `:terminal`
 - `H` - jump to the top of the view
 - `L` - jump to the bottom of the view
+- `g.` - jump to the next change
 - `g;` - jump to the last change
+- `gi` - insert at the last insert position
 
 ## Splits
 
@@ -179,6 +181,7 @@
 - `:!{cmd}` - execute `{cmd}`
 - `:r!{cmd}` - execute `{cmd}` and insert its standard output below the cursor
 - `'<,'>w !{cmd}` - pass selection to `{cmd}` and print its output in viminfo
+- `q:` - open command history (in normal mode). Hit `<CR>` to execute.
 
 ## Ranges
 
@@ -207,6 +210,7 @@
 - `v<text-object><Esc>` - to go to the text object
 - `:verbose set <value>?` - get which file changes a variable
 - `:'<,'>t'a` - to copy last selection under mark `a`
+- `:'<,'>norm A;` - run normal mode command on each line
 - `:s/someWord/\r/` - replace _someWord_ with new line
 - `:doautocmd <group> <event>` - run an autocmd group
 - `:put x` - to paste the contents of register `x` to current buffer
