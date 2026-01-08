@@ -103,3 +103,4 @@
 | ------------------------------- | ------------------------ |
 | <kbd>Shift</kbd>+<kbd>Tab</kbd> | Complete and search      |
 | <kbd>Alt</kbd>+<kbd>S</kbd>     | Toggle "sudo" on command |
+| <kbd>Ctrl</kbd>+<kbd>D</kbd>    | Send `EOF` to program    |
