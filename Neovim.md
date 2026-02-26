@@ -1,12 +1,11 @@
 # Neovim Cheatsheet
 
-- `:w ++p` - to save a file and create all necessary directories
+- `:w ++p` - save a file and create all necessary directories
 - `:f ./newfile` - copy currently opened file and give it a new name
 - `:e %:h/file` - edit a file relative to the currently opened buffer parent directory
 - `:cq` - quits Neovim with 1 error code (useful for aborting git commits)
 - `:reg` - show contents of the registers
 - `:%!` - filter the entire buffer through an external command
-- `gp` - selects the pasted text (custom)
 - `gv` - reselects the last selection
 - `ga` - information about a character under cursor
 - `gU{motion}` - convert to uppercase
@@ -18,7 +17,7 @@
 - `q{A-Z}` - append to a macro
 - `*` - searches forward for the word nearest to the cursor
 
-## Marks (via me)
+## Marks (via [me](https://github.com/kamack38/dotfiles/blob/main/.config/nvim/lua/mappings.lua#L132))
 
 - `mx` - toggle mark 'x' and display it in the leftmost column
 - `dmx` - remove mark 'x'
@@ -27,7 +26,7 @@
 - `m]` - jump to next mark
 - `m[` - jump to previous mark
 
-## Surround (via nvim-surround)
+## Surround (via [nvim-surround](https://github.com/kylechui/nvim-surround))
 
 - `ys{motion}{char}` - surrounds a _{motion}_ with a _{char}_
 - `ds{char}` - delete a _{char}_ surround
@@ -76,7 +75,7 @@
 
 [All text objects](https://neovim.io/doc/user/vimindex.html#_2.1-text-objects)
 
-### Additional text objects (via nvim-various-textobjs)
+### Additional text objects (via [nvim-various-textobjs](https://github.com/chrisgrieser/nvim-various-textobjs))
 
 | textobject             | description                                                                                | inner / outer                            |         keymaps          | filetypes (for default keymaps) |
 | :--------------------- | :----------------------------------------------------------------------------------------- | :--------------------------------------- | :----------------------: | :------------------------------ |
@@ -201,7 +200,7 @@
 - `<C-u>` - delete till the start of the line
 - `<C-o>` - go to normal mode only for the next command
 
-## Git (using gitsigns)
+## Git (using [gitsigns.nvim](https://github.com/lewis6991/gitsigns.nvim))
 
 - `:Gitsigns stage_hunk` - toggle stage the current hunk (works with visual selection)
 
