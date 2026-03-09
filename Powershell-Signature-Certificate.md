@@ -48,7 +48,10 @@ Export-Certificate -Cert $cert -FilePath c:\certs\user.cer
 ```
 
 ## Import PFX certificate
+
 ```powershell
 $mypwd = ConvertTo-SecureString -String "1234" -Force -AsPlainText
 Import-PfxCertificate $cert -CertStoreLocation Cert:\CurrentUser\Root -Password $mypwd
 ```
+
+- [Set-AuthenticodeSignature (Unkown Error)](https://github.com/PowerShell/PowerShell/issues/4753)
