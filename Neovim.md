@@ -77,41 +77,36 @@
 
 ### Additional text objects (via [nvim-various-textobjs](https://github.com/chrisgrieser/nvim-various-textobjs))
 
-| textobject             | description                                                                                | inner / outer                            |         keymaps          | filetypes (for default keymaps) |
-| :--------------------- | :----------------------------------------------------------------------------------------- | :--------------------------------------- | :----------------------: | :------------------------------ |
-| indentation            | lines with same or higher indentation                                                      |                                          | `ii`, `ai`, `aI`, (`iI`) | all                             |
-| restOfIndentation      | lines down with same or higher indentation                                                 | \-                                       |           `R`            | all                             |
-| greedyOuterIndentation | outer indentation, expanded to blank lines; useful to get functions with annotations       | o: a blank, like `ap`/`ip`               |        `ag`/`ig`         | all                             |
-| subword                | like `iw`, but treating `-` and `_` as word delimiters _and_ only part of camelCase        | o: trailing `_`,`-`, or space            |        `iS`/`aS`         | all                             |
-| toNextClosingBracket   | from cursor to next closing `]`, `)`, or `}`                                               | \-                                       |           `C`            | all                             |
-| toNextQuotationMark    | from cursor to next unescaped[^1] `"`, `'`, or `` ` ``                                     | \-                                       |           `Q`            | all                             |
-| anyQuote               | between any unescaped[^1] `"`, `'`, or `` ` `` _in a line_                                 | o: quotation marks                       |        `iq`/`aq`         | all                             |
-| anyBracket             | between any `()`, `[]`, or `{}` _in a line_                                                | o: brackets                              |        `io`/`ao`         | all                             |
-| restOfParagraph        | like `}`, but linewise                                                                     | \-                                       |           `r`            | all                             |
-| entireBuffer           | entire buffer as one text object                                                           | \-                                       |           `gG`           | all                             |
-| nearEoL                | from cursor position to end of line, minus one character                                   | \-                                       |           `n`            | all                             |
-| lineCharacterwise      | current line, but characterwise                                                            | o: indentation and trailing spaces       |        `i_`/`a_`         | all                             |
-| column                 | column down until indent or shorter line. Accepts `{count}` for multiple columns.          | \-                                       |           `\|`           | all                             |
-| value                  | value of key-value pair, or right side of a assignment, excl. trailing comment (in a line) | o: trailing commas or semicolons         |        `iv`/`av`         | all                             |
-| key                    | key of key-value pair, or left side of a assignment                                        | o: includes the `=` or `:`               |        `ik`/`ak`         | all                             |
-| url                    | works with `http[s]` or any other protocol                                                 | \-                                       |           `L`            | all                             |
-| number                 | numbers, similar to `<C-a>`                                                                | i: digits, o: including `-`, `,` and `.` |        `in`/`an`         | all                             |
-| diagnostic             | LSP diagnostic (requires built-in LSP)                                                     | \-                                       |           `!`            | all                             |
-| closedFold             | closed fold                                                                                | o: one line after the last folded line   |        `iz`/`az`         | all                             |
-| chainMember            | field with optional call, like `.foo(param)` or `.bar`                                     | o: leading `.` (or `:`)                  |        `im`/`am`         | all                             |
-| visibleInWindow        | all lines visible in the current window                                                    | \-                                       |           `gw`           | all                             |
-| restOfWindow           | from the cursorline to the last line in the window                                         | \-                                       |           `gW`           | all                             |
-| lastChange             | Last non-deletion-change, yank, or paste.[^2]                                              | \-                                       |           `g;`           | all                             |
-| mdlink                 | markdown link like `[title](url)`                                                          | i: only the link title (`[]`)            |        `il`/`al`         | markdown, toml                  |
-| mdEmphasis             | markdown text enclosed by `*`, `**`, `_`, `__`, `~~`, or `==`                              | i: only the emphasis content             |        `ie`/`ae`         | markdown                        |
-| mdFencedCodeBlock      | markdown fenced code (enclosed by three backticks)                                         | o: enclosing backticks                   |        `iC`/`aC`         | markdown                        |
-| cssSelector            | class in CSS like `.my-class`                                                              | o: trailing comma and space              |        `ic`/`ac`         | css, scss                       |
-| cssColor               | color in CSS (hex, rgb, or hsl)                                                            | i: only the color value                  |        `i#`/`a#`         | css, scss                       |
-| htmlAttribute          | attribute in html/xml like `href="foobar.com"`                                             | i: is only the value inside the quotes   |        `ix`/`ax`         | html, xml, css, scss, vue       |
-| doubleSquareBrackets   | text enclosed by `[[]]`                                                                    | o: includes the four square brackets     |        `iD`/`aD`         | lua, shell, neorg, markdown     |
-| shellPipe              | segment until/after a pipe character (`\|`)                                                | o: includes the pipe                     |        `iP`/`aP`         | bash, zsh, fish, sh             |
-| pyTripleQuotes         | python strings surrounded by three quotes (regular or f-string)                            | i: excludes the `"""` or `'''`           |        `iy`/`ay`         | python                          |
-| notebookCell           | cell delimited by _double percent comment_, such as `# %%`                                 | o: includes the bottom cell border       |        `iN`/`aN`         | all                             |
+| textobject             | description                                                                                | inner / outer                            |         keymaps          |
+| :--------------------- | :----------------------------------------------------------------------------------------- | :--------------------------------------- | :----------------------: |
+| indentation            | lines with same or higher indentation                                                      |                                          | `ii`, `ai`, `aI`, (`iI`) |
+| restOfIndentation      | lines down with same or higher indentation                                                 | \-                                       |           `R`            |
+| greedyOuterIndentation | outer indentation, expanded to blank lines; useful to get functions with annotations       | o: a blank, like `ap`/`ip`               |        `ag`/`ig`         |
+| subword                | segment of a `camelCase,` `snake_case,` and `kebab-case` words.                            | o: trailing/leading `_`,`-`              |        `iS`/`aS`         |
+| toNextClosingBracket   | from cursor to next closing `]`, `)`, or `}`                                               | \-                                       |           `C`            |
+| toNextQuotationMark    | from cursor to next unescaped `"`, `'`, or `` ` ``                                         | \-                                       |           `Q`            |
+| anyQuote               | between any unescaped `"`, `'`, or `` ` `` _in a line_                                     | o: quotation marks                       |        `iq`/`aq`         |
+| anyBracket             | between any `()`, `[]`, or `{}` _in a line_                                                | o: brackets                              |        `io`/`ao`         |
+| restOfParagraph        | like `}`, but linewise                                                                     | \-                                       |           `r`            |
+| entireBuffer           | entire buffer as one text object                                                           | \-                                       |           `gG`           |
+| nearEoL                | from cursor position to end of line, minus one character                                   | \-                                       |           `n`            |
+| lineCharacterwise      | current line, but characterwise                                                            | o: indentation and trailing spaces       |        `i_`/`a_`         |
+| column                 | column down until indent or shorter line. Accepts `{count}` for multiple columns.          | \-                                       |           `\|`           |
+| value                  | value of key-value pair, or right side of a assignment, excl. trailing comment (in a line) | o: trailing commas or semicolons         |        `iv`/`av`         |
+| key                    | key of key-value pair, or left side of a assignment                                        | o: includes the `=` or `:`               |        `ik`/`ak`         |
+| url                    | works with `http[s]` or any other protocol                                                 | \-                                       |           `L`            |
+| number                 | numbers, similar to `<C-a>`                                                                | i: digits, o: including `-`, `,` and `.` |        `in`/`an`         |
+| diagnostic             | LSP diagnostic (requires built-in LSP)                                                     | \-                                       |           `!`            |
+| closedFold             | closed fold                                                                                | o: one line after the last folded line   |        `iz`/`az`         |
+| chainMember            | field with optional call, like `.foo(param)` or `.bar`                                     | o: leading `.` (or `:`)                  |        `im`/`am`         |
+| visibleInWindow        | all lines visible in the current window                                                    | \-                                       |           `gw`           |
+| restOfWindow           | from the cursorline to the last line in the window                                         | \-                                       |           `gW`           |
+| lastChange             | Last non-deletion-change, yank, or paste.[^2]                                              | \-                                       |           `g;`           |
+| notebookCell           | cell delimited by _double percent comment_, such as `# %%`                                 | o: includes the bottom cell border       |        `iN`/`aN`         |
+| emoji                  | single emoji (or Nerdfont glyph)                                                           | \- `.`                                   |                          |
+| argument               | comma-separated argument                                                                   | o: includes the `,`                      |        `i,`/`a,`         |
+| filepath               | UNIX-filepath; supports `~` or `$HOME`, but not spaces in the filepath.                    | i: only the filename                     |        `iF`/`aF`         |
+| color                  | HEX; RGB or HSL in CSS format; ANSI color code.                                            | i: only color value                      |        `i#`/`a#`         |
 
 ## Jumping
 
