@@ -199,6 +199,11 @@
 
 - `:Gitsigns stage_hunk` - toggle stage the current hunk (works with visual selection)
 
+## Diff Mode
+
+- `do` or `:diffget`- obtain (pull) changes from adjacent window
+- `dp` or `:diffput`- Put (push) changes to adjacent window
+
 ## Tips
 
 - `v<text-object><Esc>` - to go to the text object
