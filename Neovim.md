@@ -214,6 +214,7 @@
 - `:doautocmd <group> <event>` - run an autocmd group
 - `:put x` - to paste the contents of register `x` to current buffer
 - `[/]<Space>` - insert a new line above / below the cursour
+- `:%s/\s\+$//e` - remove trailing whitespace
 
 [All Neovim mappings](https://neovim.io/doc/user/vimindex.html)
 [Signing Git commits in NeoVim](https://sbulav.github.io/vim/neovim-signing-git-commits/)
