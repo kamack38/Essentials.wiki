@@ -17,6 +17,11 @@
 - `q{A-Z}` - append to a macro
 - `*` - searches forward for the word nearest to the cursor
 
+## Completion (via [blink.cmp](https://github.com/Saghen/blink.cmp))
+
+- `<C-Space>` - show completion
+- `<C-e>` - cancel completion
+
 ## Marks (via [me](https://github.com/kamack38/dotfiles/blob/main/.config/nvim/lua/mappings.lua#L132))
 
 - `mx` - toggle mark 'x' and display it in the leftmost column
