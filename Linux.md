@@ -14,6 +14,7 @@
 - `rsync -avu --delete "/home/user/from" "/home/user/to"` sync two directories
 - `git merge-file merged.txt empty.txt file2.txt` - merge `merged.txt` and `file2.txt`
 - `flatpak uninstall --unused` - uninstall unused flatpaks
+- `sudo faillock --user <username> --reset` - reset failed login attempts
 
 ## Filesystem
 
