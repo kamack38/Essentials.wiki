@@ -31,6 +31,15 @@
 - `m]` - jump to next mark
 - `m[` - jump to previous mark
 
+## Incremental selection
+
+- `v_an` - select parent node
+- `v_in` - select previous child node
+- `]n`/`[n` - select next/previous node
+- `]N`/`[N` - expand selection to next/previous node
+
+- [See more](https://neovim.io/doc/user/treesitter/#treesitter-incremental-selection)
+
 ## Surround (via [nvim-surround](https://github.com/kylechui/nvim-surround))
 
 - `ys{motion}{char}` - surrounds a _{motion}_ with a _{char}_
