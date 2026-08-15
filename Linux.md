@@ -216,3 +216,11 @@ systemctl --user daemon-reload
 - `halt` - shutdown
 
 [All commands](https://www.gnu.org/software/grub/manual/legacy/Command_002dline-and-menu-entry-commands.html)
+
+## Networking
+
+### Ignore Automatic DHCP DNS
+
+```bash
+nmcli connection modify "Wired connection 1" ipv4.ignore-auto-dns yes ipv6.ignore-auto-dns yes
+```
