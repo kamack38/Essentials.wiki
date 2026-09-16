@@ -64,6 +64,7 @@
 | <kbd>Ctrl</kbd> + <kbd>K</kbd>                    | Focus address bar for web search  |
 | <kbd>Ctrl</kbd> + <kbd>L</kbd>                    | Focus address bar                 |
 | <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>]</kbd> | Pop-out the floating video player |
+| <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>R</kbd>   | Toggle reader mode                |
 
 - [Firefox Shortcuts](https://support.mozilla.org/en-US/kb/keyboard-shortcuts-perform-firefox-tasks-quickly)
 - [Chrome Shortcuts](https://support.google.com/chrome/answer/157179)
