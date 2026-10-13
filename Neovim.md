@@ -122,6 +122,13 @@
 | filepath               | UNIX-filepath; supports `~` or `$HOME`, but not spaces in the filepath.                    | i: only the filename                     |        `iF`/`aF`         |
 | color                  | HEX; RGB or HSL in CSS format; ANSI color code.                                            | i: only color value                      |        `i#`/`a#`         |
 
+### Even more text-objects
+
+- `aa`/`ia` - `@parameter.outer/inner`
+- `af`/`if` - `@function.outer/inner`
+- `ac`/`ic` - inner/outer subword
+- `as` - `@local.scope`
+
 ## Jumping
 
 - `(` and `)` - moves between sentences
