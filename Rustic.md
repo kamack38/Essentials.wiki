@@ -32,6 +32,14 @@ rustic restore -r <path to repository> <snapshot id>[:path inside repository] <p
 > [!NOTE]
 > `<snapshot-id>` can be `latest` to use the newest snapshot
 
+# Difference
+
+Shows difference between last two snapshots
+
+```bash
+rustic diff latest~1 latest
+```
+
 # Links
 
 - [User documentation](https://rustic.cli.rs/docs/)
