@@ -100,8 +100,9 @@
 
 ## Fish
 
-| Key bind                        | Function                 |
-| ------------------------------- | ------------------------ |
-| <kbd>Shift</kbd>+<kbd>Tab</kbd> | Complete and search      |
-| <kbd>Alt</kbd>+<kbd>S</kbd>     | Toggle "sudo" on command |
-| <kbd>Ctrl</kbd>+<kbd>D</kbd>    | Send `EOF` to program    |
+| Key bind                        | Function                        |
+| ------------------------------- | ------------------------------- |
+| <kbd>Shift</kbd>+<kbd>Tab</kbd> | Complete and search             |
+| <kbd>Alt</kbd>+<kbd>S</kbd>     | Toggle "sudo" on command        |
+| <kbd>Ctrl</kbd>+<kbd>D</kbd>    | Send `EOF` to program           |
+| <kbd>Alt</kbd>+<kbd>E</kbd>     | Open current cmd line in editor |
