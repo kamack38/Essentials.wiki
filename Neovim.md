@@ -197,6 +197,7 @@
 - `:r!{cmd}` - execute `{cmd}` and insert its standard output below the cursor
 - `'<,'>w !{cmd}` - pass selection to `{cmd}` and print its output in viminfo
 - `q:` - open command history (in normal mode). Hit `<CR>` to execute.
+- `g<` - show recent messages in a pager
 
 ## Ranges
 
